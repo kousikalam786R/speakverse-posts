@@ -17,6 +17,9 @@ Spec types (keep text short: these are big-type designs):
            Word of the day: top word + "(Word of the day)", bottom = short meaning + "(Meaning)" + example as extra.
  speaking  {"type":"speaking","prompt":"Describe your favourite place in your city.","questions":["...","...","..."]}
  carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-5 slides)
+
+Optional top-level "handle": the tag text at the bottom of each image (default "@reel_speakverse").
+LinkedIn posts use "handle":"speakverse.in".
 """
 import json, os, sys, asyncio
 from PIL import Image
@@ -64,6 +67,7 @@ async def render(pages, out, name):
 
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1]))
+    T.HANDLE = spec.get("handle", T.HANDLE)
     out = os.path.abspath(sys.argv[2])
     name = sys.argv[3] if len(sys.argv) > 3 else "post"
     pages = [build(x) for x in spec["slides"]] if spec["type"] == "carousel" else [build(spec)]

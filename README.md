@@ -11,3 +11,10 @@ Weekly rotation (7:30 PM IST): Mon word of the day · Tue common mistake · Wed 
 Thu speaking prompt · Fri word of the day · Sat common mistake · Sun carousel.
 
 Fonts: Poppins (SIL Open Font License 1.1).
+
+## LinkedIn (SpeakVerse company page)
+
+Separate content, 3 posts a week at 9:30 AM IST: Mon workplace English · Wed founder journey or EdTech insight (alternating) · Fri teacher marketplace or workplace English (alternating).
+- `posts/linkedin/<date>/` – LinkedIn images (same Notes design, tag "speakverse.in")
+- `posts/linkedin/log.csv` – every LinkedIn post so far
+- `generator/specs/linkedin/` – specs used (each has `"handle":"speakverse.in"`)

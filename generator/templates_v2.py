@@ -6,6 +6,7 @@ All posts are 1080x1350 (4:5 portrait). Each function returns a complete HTML pa
 import html
 
 W, H = 1080, 1350
+HANDLE = "@reel_speakverse"  # make_post.py sets this from the spec's optional "handle" field
 INK = "#1D1D1F"
 PAPER = "#FBF8F1"
 GRID = "#ECE5D8"
@@ -50,7 +51,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;font-family:Lora,Georgia,serif;co
 
 def handle(light=False):
     color = "#E9E1D2" if light else "#5B5B60"
-    return f'<div class="handle" style="color:{color}"><img src="logo.png" alt="">@reel_speakverse</div>'
+    return f'<div class="handle" style="color:{color}"><img src="logo.png" alt="">{html.escape(HANDLE)}</div>'
 
 
 def note(pairs, title=None):
