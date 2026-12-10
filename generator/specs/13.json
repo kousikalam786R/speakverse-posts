@@ -1,0 +1,4 @@
+{"type":"carousel","slides":[
+{"type":"split","top":{"word":"Tell me about yourself","note":"(Interview question)","size":96},"bottom":{"word":"Answer like a pro","note":"(4 phrases → swipe)","size":96},"image":"objects/briefcase.png"},
+{"type":"note","title":"INTERVIEW ENGLISH","pairs":[{"label":"Start with","tone":"blue","text":"I'm currently working as a …"},{"label":"Show experience","tone":"sage","text":"I have three years of experience in …"}]},
+{"type":"note","title":"INTERVIEW ENGLISH","pairs":[{"label":"Share a strength","tone":"butter","text":"I'm especially good at …"},{"label":"End strong","tone":"peach","text":"I'm excited about this role because …"}]}]}

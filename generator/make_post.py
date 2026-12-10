@@ -1,77 +1,70 @@
-"""Render one SpeakVerse Instagram post to 1080x1080 PNG(s).
+"""Render one SpeakVerse Instagram post (v2 "Notes" style) to 1080x1350 PNG(s).
 
-Usage:  python3 make_post.py spec.json OUT_DIR
-spec.json examples:
- {"type":"word","word":"Eloquent","pron":"/ˈel.ə.kwənt/","pos":"adjective",
-  "meaning":"...","example":"..."}
- {"type":"mistake","wrong":"...","right":"...","tip":"... (may use <em>)"}
- {"type":"speaking","prompt":"...","questions":["...","...","..."]}
- {"type":"carousel","pill":"MINI LESSON","cover_h1":"...","cover_sub":"...",
-  "list_h":"...","items":[["phrase","meaning"],...],"cta_h":"...","cta_p":"..."}
-Keep text lengths close to the Week 1 examples so everything fits.
-Carousels have 3-5 items. Writes slide1..3.png for carousels, post.png otherwise.
+Usage:  python3 make_post.py spec.json OUT_DIR [NAME]
+Writes NAME.png (single post) or NAME-slide1.png, NAME-slide2.png ... (carousel). NAME defaults to "post".
+
+Spec types (keep text short: these are big-type designs):
+ note      {"type":"note","title":"COMMON MISTAKE" (optional),
+            "pairs":[{"label":"Don't say","tone":"peach","text":"Let's discuss about the plan."},
+                     {"label":"Say this","tone":"sage","text":"Let's discuss the plan."}]}
+           2-3 pairs; label <= 22 chars; text <= 40 chars. tones: blue, sage, peach, butter, lilac.
+           Mistake posts: "Don't say"(peach) / "Say this"(sage) / optional third row.
+           Levels posts: "Basic English"(blue) / "Fluent English"(sage) / "Casual English"(butter).
+ split     {"type":"split","top":{"word":"Very tired","note":"(Basic)"},
+            "bottom":{"word":"Exhausted","note":"(Advanced)","extra":"optional italic line <= 70 chars"},
+            "image":"objects/sleeping_face.png" (optional 3D emoji, path relative to this folder)}
+           word <= 14 chars per line (2 short lines max); optional "size" (default 132) to shrink long words.
+           Word of the day: top word + "(Word of the day)", bottom = short meaning + "(Meaning)" + example as extra.
+ speaking  {"type":"speaking","prompt":"Describe your favourite place in your city.","questions":["...","...","..."]}
+ carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-5 slides)
 """
-import json, os, re, sys, asyncio, html
+import json, os, sys, asyncio
 from PIL import Image
 from playwright.async_api import async_playwright
-import templates as T
+import templates_v2 as T
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-def word_html(s):
-    tpl = open(os.path.join(HERE, 'word_template.html')).read()
-    e = html.escape
-    return (tpl.replace('{{WORD}}', e(s['word'])).replace('{{PRON}}', e(s['pron']))
-            .replace('{{POS}}', e(s['pos'])).replace('{{MEANING}}', e(s['meaning']))
-            .replace('{{EXAMPLE}}', e(s['example'])))
 
 def build(s):
-    t = s['type']
-    if t == 'word': return word_html(s), 1080
-    if t == 'mistake': return T.mistake('Common mistake', s['wrong'], s['right'], s['tip']), 1080
-    if t == 'speaking': return T.speaking('Speaking practice', s['prompt'], s['questions']), 1080
-    if t == 'carousel':
-        return T.carousel('Carousel', s['pill'], s['cover_h1'], s['cover_sub'], s['list_h'],
-                          [tuple(i) for i in s['items']], s['cta_h'], s['cta_p']), 3240
-    raise SystemExit('unknown type ' + t)
+    t = s["type"]
+    if t == "note":
+        return T.note(s["pairs"], title=s.get("title"))
+    if t == "split":
+        return T.split(s["top"], s["bottom"], image=s.get("image"))
+    if t == "speaking":
+        return T.speaking(s["prompt"], s["questions"], label=s.get("label", "60-second speaking challenge"))
+    raise SystemExit("unknown type " + t)
 
-FONTS = '''<style>
-@font-face{font-family:Poppins;src:url(fonts/Poppins-Regular.ttf);font-weight:400}
-@font-face{font-family:Poppins;src:url(fonts/Poppins-Italic.ttf);font-weight:400;font-style:italic}
-@font-face{font-family:Poppins;src:url(fonts/Poppins-Medium.ttf);font-weight:500}
-@font-face{font-family:Poppins;src:url(fonts/Poppins-Bold.ttf);font-weight:600 900}
-</style>'''
 
-def plain(s):
-    s = s.replace('<script src="./support.js"></script>', '')
-    s = re.sub(r'<link[^>]*>', '', s)
-    for tag in ('<x-dc>', '</x-dc>', '<helmet>', '</helmet>'): s = s.replace(tag, '')
-    s = re.sub(r'<script type="text/x-dc".*?</script>', '', s, flags=re.S)
-    s = s.replace(T.LOGO, 'logo.png')
-    return s.replace('</head>', FONTS + '</head>')
-
-async def render(page_html, width, out):
+async def render(pages, out, name):
     os.makedirs(out, exist_ok=True)
-    path = os.path.join(HERE, '_render.html'); open(path, 'w').write(page_html)
+    exe = next((x for x in ["/usr/bin/google-chrome", "/usr/bin/chromium"] if os.path.exists(x)), None)
+    written = []
     async with async_playwright() as p:
-        exe = next((x for x in ['/usr/bin/google-chrome', '/usr/bin/chromium'] if os.path.exists(x)), None)
-        b = await p.chromium.launch(**({'executable_path': exe} if exe else {}), args=['--allow-file-access-from-files'])
-        pg = await b.new_page(viewport={'width': width, 'height': 1080})
-        await pg.goto('file://' + path); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
-        # overflow check: content must not spill past 1080px tall
-        h = await pg.evaluate('document.body.scrollHeight')
-        shot = os.path.join(out, '_full.png'); await pg.screenshot(path=shot)
+        b = await p.chromium.launch(**({"executable_path": exe} if exe else {}), args=["--allow-file-access-from-files"])
+        pg = await b.new_page(viewport={"width": T.W, "height": T.H})
+        for i, html in enumerate(pages, 1):
+            path = os.path.join(HERE, "_render.html")
+            open(path, "w").write(html)
+            await pg.goto("file://" + path)
+            await pg.evaluate("document.fonts.ready")
+            await pg.wait_for_timeout(250)
+            over = await pg.evaluate("""() => [...document.querySelectorAll('div,span')].some(el => {
+                const r = el.getBoundingClientRect(); return r.right > innerWidth + 1 || r.bottom > innerHeight + 1; })""")
+            if over:
+                print(f"WARNING: slide {i} has content outside the frame - shorten the text", file=sys.stderr)
+            fn = f"{name}.png" if len(pages) == 1 else f"{name}-slide{i}.png"
+            await pg.screenshot(path=os.path.join(out, fn))
+            written.append(fn)
         await b.close()
-    os.remove(path)
-    if h > 1085: print(f'WARNING: content is {h}px tall (over 1080) - shorten the text', file=sys.stderr)
-    im = Image.open(shot)
-    if width == 1080: im.save(os.path.join(out, 'post.png'))
-    else:
-        for i in range(3): im.crop((i*1080, 0, (i+1)*1080, 1080)).save(os.path.join(out, f'slide{i+1}.png'))
-    os.remove(shot)
+    os.remove(os.path.join(HERE, "_render.html"))
+    return written
 
-if __name__ == '__main__':
-    spec = json.load(open(sys.argv[1])); out = os.path.abspath(sys.argv[2])
-    h, w = build(spec)
-    asyncio.run(render(plain(h), w, out))
-    print('wrote', sorted(os.listdir(out)))
+
+if __name__ == "__main__":
+    spec = json.load(open(sys.argv[1]))
+    out = os.path.abspath(sys.argv[2])
+    name = sys.argv[3] if len(sys.argv) > 3 else "post"
+    pages = [build(x) for x in spec["slides"]] if spec["type"] == "carousel" else [build(spec)]
+    print("wrote", asyncio.run(render(pages, out, name)))

@@ -1,0 +1,4 @@
+{"type":"carousel","slides":[
+{"type":"split","top":{"word":"I'm busy","note":"(Basic)"},"bottom":{"word":"Sound fluent","note":"(5 better ways → swipe)","size":112},"image":"objects/hourglass.png"},
+{"type":"note","title":"INSTEAD OF \"I'M BUSY\"","pairs":[{"label":"Right now","tone":"blue","text":"I'm tied up right now."},{"label":"Lots to do","tone":"sage","text":"I've got a lot on my plate."},{"label":"At work","tone":"butter","text":"I'm swamped today."}]},
+{"type":"note","title":"INSTEAD OF \"I'M BUSY\"","pairs":[{"label":"Very busy","tone":"peach","text":"I'm up to my ears in work."},{"label":"Polite","tone":"lilac","text":"Can we talk later?"}]}]}
