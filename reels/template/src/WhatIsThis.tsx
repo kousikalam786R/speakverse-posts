@@ -14,15 +14,28 @@ import { Audio } from "@remotion/media";
 import { loadFont } from "@remotion/fonts";
 
 // ---------- Brand ----------
-const BLUE = "#0067DD";
-const NAVY = "#0B1F3A";
-const YELLOW = "#FFC531";
-const BG = "#F2F7FE";
-const FONT = "Poppins";
+const BLUE = "#23417A"; // deep SpeakVerse blue
+const NAVY = "#1D1D1F"; // ink
+const YELLOW = "#F6E8BF"; // butter highlighter
+const SAGE = "#D5E4D0";
+const PEACH = "#F6DCCD";
+const CREAM = "#F4EBDD";
+const BG = "#FBF8F1";
+const PAPER = {
+  backgroundColor: BG,
+  backgroundImage:
+    "linear-gradient(#ECE5D8 2px, transparent 2px), linear-gradient(90deg, #ECE5D8 2px, transparent 2px)",
+  backgroundSize: "60px 60px",
+} as const;
+const FONT = "Lora";
+const DISPLAY = "Fraunces";
 
-loadFont({ family: FONT, url: staticFile("fonts/Poppins-Regular.ttf"), weight: "400" });
-loadFont({ family: FONT, url: staticFile("fonts/Poppins-Medium.ttf"), weight: "500" });
-loadFont({ family: FONT, url: staticFile("fonts/Poppins-Bold.ttf"), weight: "700" });
+loadFont({ family: FONT, url: staticFile("fonts/lora-latin-400-normal.woff2"), weight: "400" });
+loadFont({ family: FONT, url: staticFile("fonts/lora-latin-500-normal.woff2"), weight: "500" });
+loadFont({ family: FONT, url: staticFile("fonts/lora-latin-600-normal.woff2"), weight: "700" });
+loadFont({ family: FONT, url: staticFile("fonts/lora-latin-400-italic.woff2"), weight: "400", style: "italic" });
+loadFont({ family: DISPLAY, url: staticFile("fonts/fraunces-latin-800-normal.woff2"), weight: "800" });
+loadFont({ family: DISPLAY, url: staticFile("fonts/fraunces-latin-900-normal.woff2"), weight: "900" });
 
 // ---------- Data ----------
 export type Item = {
@@ -76,7 +89,7 @@ const Logo: React.FC<{ size?: number; dark?: boolean }> = ({ size = 76, dark = t
     >
       <Img src={staticFile("logo.png")} style={{ width: size * 0.78, height: size * 0.78, objectFit: "contain" }} />
     </div>
-    <span style={{ fontSize: size * 0.48, fontWeight: 700, color: dark ? NAVY : "#FFFFFF" }}>SpeakVerse</span>
+    <span style={{ fontSize: size * 0.5, fontWeight: 800, fontFamily: DISPLAY, color: dark ? BLUE : CREAM }}>SpeakVerse</span>
   </div>
 );
 
@@ -91,23 +104,23 @@ const Intro: React.FC<{ title: string; subtitle: string; count: number }> = ({ t
           alignSelf: "flex-start",
           background: YELLOW,
           color: NAVY,
-          fontWeight: 700,
-          fontSize: 40,
-          letterSpacing: 4,
-          padding: "16px 36px",
-          borderRadius: 999,
+          fontWeight: 500,
+          fontSize: 50,
+          padding: "10px 30px 14px",
+          borderRadius: 18,
           opacity: interpolate(frame, [0, 0.4 * fps], [0, 1], clamp),
         }}
       >
-        ENGLISH QUIZ · {count} WORDS
+        English quiz · {count} words
       </div>
       <div
         style={{
-          fontSize: 112,
-          lineHeight: 1.08,
-          fontWeight: 700,
-          color: "#FFFFFF",
-          letterSpacing: -2,
+          fontSize: 118,
+          lineHeight: 1.05,
+          fontWeight: 900,
+          fontFamily: DISPLAY,
+          color: CREAM,
+          letterSpacing: -1,
           opacity: interpolate(frame, [0.15 * fps, 0.6 * fps], [0, 1], clamp),
           translate: interpolate(frame, [0.15 * fps, 0.8 * fps], ["0px 60px", "0px 0px"], {
             ...clamp,
@@ -119,10 +132,10 @@ const Intro: React.FC<{ title: string; subtitle: string; count: number }> = ({ t
       </div>
       <div
         style={{
-          fontSize: 50,
+          fontSize: 52,
           lineHeight: 1.35,
-          color: "#E3EEFC",
-          fontWeight: 500,
+          color: "#C9D4EA",
+          fontStyle: "italic",
           opacity: interpolate(frame, [0.6 * fps, 1.1 * fps], [0, 1], clamp),
         }}
       >
@@ -141,17 +154,17 @@ const Round: React.FC<{ item: Item; index: number; total: number }> = ({ item, i
   const secsLeft = Math.max(1, Math.ceil((reveal - frame) / fps));
 
   return (
-    <AbsoluteFill style={{ background: BG, padding: "150px 90px 160px", alignItems: "center" }}>
+    <AbsoluteFill style={{ ...PAPER, padding: "150px 90px 160px", alignItems: "center" }}>
       {/* top bar: counter + logo */}
       <div style={{ width: "100%", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <div
           style={{
-            background: BLUE,
-            color: "#FFFFFF",
-            fontSize: 40,
-            fontWeight: 700,
-            padding: "12px 32px",
-            borderRadius: 999,
+            background: SAGE,
+            color: NAVY,
+            fontSize: 46,
+            fontWeight: 500,
+            padding: "8px 28px 12px",
+            borderRadius: 16,
           }}
         >
           {index + 1} / {total}
@@ -167,7 +180,8 @@ const Round: React.FC<{ item: Item; index: number; total: number }> = ({ item, i
           height: 820,
           borderRadius: 64,
           background: "#FFFFFF",
-          boxShadow: "0 24px 60px rgba(0,103,221,0.14)",
+          boxShadow: "0 24px 60px rgba(35,65,122,0.14)",
+          rotate: "-2deg",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -204,7 +218,7 @@ const Round: React.FC<{ item: Item; index: number; total: number }> = ({ item, i
             opacity: interpolate(frame, [reveal - 4, reveal + 2], [1, 0], clamp),
           }}
         >
-          <div style={{ fontSize: 104, fontWeight: 700, color: NAVY, letterSpacing: -1 }}>WHAT IS THIS?</div>
+          <div style={{ fontSize: 120, fontWeight: 900, fontFamily: DISPLAY, color: BLUE, letterSpacing: -1 }}>What is this?</div>
           <div style={{ display: "flex", alignItems: "center", gap: 30 }}>
             <div
               style={{
@@ -250,26 +264,24 @@ const Round: React.FC<{ item: Item; index: number; total: number }> = ({ item, i
             }),
           }}
         >
-          <div style={{ fontSize: 132, fontWeight: 700, color: BLUE, letterSpacing: -2, lineHeight: 1.05 }}>
+          <div style={{ fontSize: 140, fontWeight: 900, fontFamily: DISPLAY, color: BLUE, letterSpacing: -1, lineHeight: 1.05 }}>
             {item.word}
           </div>
-          <div style={{ fontSize: 50, color: NAVY, fontWeight: 500 }}>{item.ipa}</div>
+          <div style={{ fontSize: 50, color: "#5B5B60", fontStyle: "italic" }}>{item.ipa}</div>
           <div
             style={{
               marginTop: 18,
-              background: "#FFFFFF",
-              borderRadius: 28,
-              padding: "22px 40px",
-              fontSize: 50,
-              fontWeight: 500,
+              background: SAGE,
+              borderRadius: 18,
+              padding: "12px 34px 16px",
+              fontSize: 56,
               color: NAVY,
-              boxShadow: "0 10px 30px rgba(11,31,58,0.08)",
             }}
           >
             “{item.answer}”
           </div>
           {item.tip ? (
-            <div style={{ marginTop: 8, fontSize: 46, fontWeight: 700, color: "#B45309" }}>{item.tip}</div>
+            <div style={{ marginTop: 14, fontSize: 48, color: NAVY, background: PEACH, borderRadius: 16, padding: "8px 28px 12px" }}>{item.tip}</div>
           ) : null}
         </div>
       </div>
@@ -296,11 +308,12 @@ const Outro: React.FC<{ title: string; cta: string; total: number }> = ({ title,
     <AbsoluteFill style={{ background: BLUE, padding: "180px 90px", justifyContent: "center", gap: 56 }}>
       <div
         style={{
-          fontSize: 104,
-          lineHeight: 1.1,
-          fontWeight: 700,
-          color: "#FFFFFF",
-          letterSpacing: -2,
+          fontSize: 116,
+          lineHeight: 1.05,
+          fontWeight: 900,
+          fontFamily: DISPLAY,
+          color: CREAM,
+          letterSpacing: -1,
           opacity: interpolate(frame, [0, 0.4 * fps], [0, 1], clamp),
         }}
       >
@@ -311,10 +324,10 @@ const Outro: React.FC<{ title: string; cta: string; total: number }> = ({ title,
           alignSelf: "flex-start",
           background: YELLOW,
           color: NAVY,
-          fontSize: 56,
-          fontWeight: 700,
-          padding: "24px 44px",
-          borderRadius: 32,
+          fontSize: 58,
+          fontWeight: 500,
+          padding: "14px 36px 18px",
+          borderRadius: 20,
           whiteSpace: "nowrap",
           scale: interpolate(frame, [0.3 * fps, 0.8 * fps], [0.7, 1], {
             ...clamp,
@@ -326,7 +339,7 @@ const Outro: React.FC<{ title: string; cta: string; total: number }> = ({ title,
       >
         Comment your score: 0–{total}
       </div>
-      <div style={{ fontSize: 48, lineHeight: 1.4, color: "#E3EEFC", fontWeight: 500 }}>{cta}</div>
+      <div style={{ fontSize: 50, lineHeight: 1.4, color: "#C9D4EA", fontStyle: "italic" }}>{cta}</div>
       <div style={{ marginTop: 40, opacity: interpolate(frame, [0.8 * fps, 1.2 * fps], [0, 1], clamp) }}>
         <Logo size={96} dark={false} />
       </div>
@@ -338,7 +351,7 @@ const Outro: React.FC<{ title: string; cta: string; total: number }> = ({ title,
 export const WhatIsThis: React.FC<WhatIsThisProps> = ({ title, subtitle, items, outroTitle, outroCta }) => {
   const { fps } = useVideoConfig();
   return (
-    <AbsoluteFill style={{ fontFamily: FONT, background: BG }}>
+    <AbsoluteFill style={{ fontFamily: FONT, ...PAPER }}>
       <Sequence name="Intro" durationInFrames={INTRO * fps}>
         <Intro title={title} subtitle={subtitle} count={items.length} />
         <Audio src={staticFile("sfx/whoosh.wav")} volume={0.6} />
