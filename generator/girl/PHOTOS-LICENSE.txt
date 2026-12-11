@@ -1,4 +1,11 @@
-photo_cheer.png      - cut-out of Pexels photo 6250951 by SHVETS production (Pexels licence: free to use and modify, no attribution required)
-photo_surprised.png  - cut-out of Pexels photo 8727421 by Tima Miroshnichenko (Pexels licence)
+Real-photo poses (photo_*.png) are cut-outs of Pexels photos (Pexels licence: free to use and modify, no attribution required).
+photo_cheer       - Pexels 6250951 (SHVETS production)        photo_surprised  - Pexels 8727421 (Tima Miroshnichenko)
+photo_stressed    - Pexels 4928700 (Anna Tarazevich)          photo_serious    - Pexels 4342352 (Edmond Dantes)
+photo_reach       - Pexels 7676483 (Ivan S)                   photo_proud      - Pexels 37932382 (Mahyaddin Jabbarli)
+photo_unbothered  - Pexels 8217375 (MART PRODUCTION)          photo_pointing   - Pexels 9558266 (MART PRODUCTION)
+photo_me          - Pexels 9558719 (MART PRODUCTION)          photo_cringe     - Pexels 8638016 (Pavel Danilyuk)
+photo_ok          - Pexels 8638022 (Pavel Danilyuk)           photo_bunny      - Pexels 3760758 (Sound On)
+photo_peace       - Pexels 3760821 (Sound On)                 photo_shy        - Pexels 3760853 (Sound On)
+photo_listening   - Pexels 3760953 (Sound On)                 photo_pout       - Pexels 8727462 (Tima Miroshnichenko)
 Pexels rules to respect: do not imply these people endorse SpeakVerse (never put app promotion in their mouth),
 do not show them in a bad or offensive light, do not use them in a logo or as the brand's face.

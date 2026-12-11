@@ -47,7 +47,7 @@ def tag():
     return f'<div class="tag"><img src="logo.png" alt="">{e(V.HANDLE)}</div>'
 
 
-def girl(pose, size, right=None, left=None, bottom=-20, center=False):
+def girl(pose, size, right=None, left=None, bottom=-20, center=False, maxw=None):
     """pose: a file name in girl/. 3D poses are square (size = width = height);
     photo_* poses are real cut-out photos, drawn at height size*PHOTO_SCALE with natural width."""
     pos = f"right:{right}px" if right is not None else f"left:{left}px"
@@ -55,6 +55,10 @@ def girl(pose, size, right=None, left=None, bottom=-20, center=False):
         pos = "left:50%;transform:translateX(-50%)"
     if pose.startswith("photo_"):
         dims = f"height:{int(size * PHOTO_SCALE)}px;width:auto"
+        if maxw:
+            pos_x = "right" if (right is not None and not center) else ("center" if center else "left")
+            dims = (f"height:{int(size * PHOTO_SCALE)}px;width:{maxw}px;object-fit:contain;"
+                    f"object-position:{pos_x} bottom")
     else:
         dims = f"width:{size}px;height:{size}px"
     return f'<img class="girl" data-bleed src="girl/{e(pose)}.png" style="{dims};{pos};bottom:{bottom}px" alt="">'
@@ -68,7 +72,7 @@ def cover(title1, title2, sub, pose="tipping_hand", cta="Swipe"):
  <div class="pill" style="background:{LIME};font-size:40px;margin-top:40px;position:relative;z-index:3">{e(sub)}</div>
 </div>
 <div class="blob" data-bleed style="width:760px;height:760px;right:-120px;bottom:-260px"></div>
-{girl(pose, 640, right=-10, bottom=-60) if pose.startswith("photo_") else girl(pose, 760, right=0, bottom=-60)}
+{girl(pose, 640, right=-10, bottom=-60, maxw=640) if pose.startswith("photo_") else girl(pose, 760, right=0, bottom=-60)}
 <div class="pill" style="position:absolute;left:80px;bottom:70px;background:{VIOLET};color:#fff;font-size:36px">{e(cta)} &rarr;</div>"""
     return page(body)
 
@@ -93,7 +97,7 @@ def word(n, total, term, gloss, meaning, chat, pose="shrugging"):
  <div style="font-family:Lora,serif;font-size:46px;line-height:1.4;color:#3A3550;margin-top:22px;max-width:900px">{e(meaning)}</div>
  <div style="display:flex;flex-direction:column;gap:26px;margin-top:56px;max-width:{600 if photo else 720}px;position:relative;z-index:2">{bubbles}</div>
 </div>
-{girl(pose, 560, right=10, bottom=-30) if photo else girl(pose, 470, right=-20, bottom=-30)}"""
+{girl(pose, 560, right=10, bottom=-30, maxw=480) if photo else girl(pose, 470, right=-20, bottom=-30)}"""
     return page(body)
 
 
@@ -106,7 +110,7 @@ def ending(question, line2, pose="raising_hand", line3="Practise speaking on Spe
  <div style="font-size:36px;font-weight:500;margin-top:30px;color:#5B4C8A">{e(line3)}</div>
 </div>
 <div class="blob" data-bleed style="width:640px;height:640px;left:220px;bottom:-240px"></div>
-{girl(pose, 600, bottom=-40, center=True)}"""
+{girl(pose, 540, bottom=-40, center=True, maxw=700) if pose.startswith("photo_") else girl(pose, 600, bottom=-40, center=True)}"""
     return page(body)
 
 
@@ -130,6 +134,6 @@ def versus(label1, text1, label2, text2, pose="photo_surprised", title=None, cha
  <div class="pill" style="background:{PINK};color:#fff;font-size:38px">{e(label2)}</div>
  <div class="d" style="font-size:104px;line-height:1.05;margin-top:22px;max-width:620px">{e(text2)}</div>
 </div>
-{girl(pose, 600, right=-10, bottom=-30) if pose.startswith("photo_") else girl(pose, 520, right=-20, bottom=-30)}
+{girl(pose, 600, right=-10, bottom=-30, maxw=500) if pose.startswith("photo_") else girl(pose, 520, right=-20, bottom=-30)}
 {f'<div style="position:absolute;left:80px;bottom:110px;width:600px;display:flex;flex-direction:column;gap:22px;z-index:2">{bubbles_html(chat, 560)}</div>' if chat else ""}"""
     return page(body)
