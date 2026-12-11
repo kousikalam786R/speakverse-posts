@@ -14,7 +14,9 @@ Fonts: Poppins (SIL Open Font License 1.1).
 
 ## LinkedIn (SpeakVerse company page)
 
-Separate content, 3 posts a week at 9:30 AM IST: Mon workplace English · Wed founder journey or EdTech insight (alternating) · Fri teacher marketplace or workplace English (alternating).
-- `posts/linkedin/<date>/` – LinkedIn images (same Notes design, tag "speakverse.in")
-- `posts/linkedin/log.csv` – every LinkedIn post so far
-- `generator/specs/linkedin/` – specs used (each has `"handle":"speakverse.in"`)
+LinkedIn presents SpeakVerse as a product and company, NOT English tips (those belong to Instagram/Facebook).
+3 posts a week at 9:30 AM IST: Mon product spotlight · Wed who it's for (use cases) · Fri building SpeakVerse
+(milestones, updates, product decisions, teachers and institutes).
+- Design: "Brand" cards (Poppins, deep blue, yellow label, phone mockup) – `generator/make_linkedin.py`
+- Real app screenshots: `generator/screenshots/`
+- `posts/linkedin/<date>/` images · `posts/linkedin/log.csv` log · `generator/specs/linkedin/` specs
