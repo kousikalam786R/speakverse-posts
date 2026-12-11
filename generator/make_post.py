@@ -16,7 +16,14 @@ Spec types (keep text short: these are big-type designs):
            word <= 14 chars per line (2 short lines max); optional "size" (default 132) to shrink long words.
            Word of the day: top word + "(Word of the day)", bottom = short meaning + "(Meaning)" + example as extra.
  speaking  {"type":"speaking","prompt":"Describe your favourite place in your city.","questions":["...","...","..."]}
- carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-5 slides)
+ genz_cover  {"type":"genz_cover","title1":"Gen Z","title2":"Slang","sub":"5 words you'll hear everywhere","pose":"tipping_hand"}
+ genz_word   {"type":"genz_word","n":1,"total":5,"term":"Rizz","gloss":"= charm","meaning":"...","pose":"shrugging",
+              "chat":[{"from":"in","text":"How did he get her number?"},{"from":"out","text":"Bro has serious *rizz*."}]}
+ genz_end    {"type":"genz_end","question":"Which one do YOU use?","line2":"Comment below","pose":"raising_hand"}
+ genz_versus {"type":"genz_versus","label1":"Normal","text1":"That's great!","label2":"Gen Z","text2":"That's fire!","pose":"gesturing_ok"}
+           Gen Z types use the girl character; poses = files in girl/ (tipping_hand, raising_hand, shrugging, facepalming,
+           gesturing_ok, gesturing_no, pouting, frowning, technologist, heart_hands, dancing). Limits are in templates_genz.py.
+ carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-7 slides)
 
 Optional top-level "handle": the tag text at the bottom of each image (default "@reel_speakverse").
 LinkedIn posts use "handle":"speakverse.in".
@@ -25,6 +32,7 @@ import json, os, sys, asyncio
 from PIL import Image
 from playwright.async_api import async_playwright
 import templates_v2 as T
+import templates_genz as G
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -37,6 +45,14 @@ def build(s):
         return T.split(s["top"], s["bottom"], image=s.get("image"))
     if t == "speaking":
         return T.speaking(s["prompt"], s["questions"], label=s.get("label", "60-second speaking challenge"))
+    if t == "genz_cover":
+        return G.cover(s["title1"], s["title2"], s["sub"], pose=s.get("pose", "tipping_hand"), cta=s.get("cta", "Swipe"))
+    if t == "genz_word":
+        return G.word(s["n"], s["total"], s["term"], s["gloss"], s["meaning"], s["chat"], pose=s.get("pose", "shrugging"))
+    if t == "genz_end":
+        return G.ending(s["question"], s["line2"], pose=s.get("pose", "raising_hand"))
+    if t == "genz_versus":
+        return G.versus(s["label1"], s["text1"], s["label2"], s["text2"], pose=s.get("pose", "tipping_hand"), title=s.get("title"))
     raise SystemExit("unknown type " + t)
 
 

@@ -1,0 +1,14 @@
+{"type":"carousel","slides":[
+ {"type":"genz_cover","title1":"Gen Z","title2":"Slang","sub":"5 words you'll hear everywhere","pose":"tipping_hand"},
+ {"type":"genz_word","n":1,"total":5,"term":"Rizz","gloss":"= charm","meaning":"The ability to attract or impress someone.","pose":"gesturing_ok",
+  "chat":[{"from":"in","text":"How did he get her number so fast?"},{"from":"out","text":"Bro has serious *rizz*."}]},
+ {"type":"genz_word","n":2,"total":5,"term":"Delulu","gloss":"= delusional","meaning":"Hoping for something that won't happen.","pose":"facepalming",
+  "chat":[{"from":"in","text":"He liked my post. He loves me."},{"from":"out","text":"Girl, you're *delulu*."}]},
+ {"type":"genz_word","n":3,"total":5,"term":"It's giving","gloss":"= it has the vibe of","meaning":"What something looks or feels like.","pose":"tipping_hand",
+  "chat":[{"from":"in","text":"How's my new jacket?"},{"from":"out","text":"*It's giving* main character."}]},
+ {"type":"genz_word","n":4,"total":5,"term":"No cap","gloss":"= no lie, for real","meaning":"Used when you're being totally honest.","pose":"raising_hand",
+  "chat":[{"from":"in","text":"Is the biryani there good?"},{"from":"out","text":"Best in the city, *no cap*."}]},
+ {"type":"genz_word","n":5,"total":5,"term":"Slay","gloss":"= do amazingly well","meaning":"To do something brilliantly or look great.","pose":"heart_hands",
+  "chat":[{"from":"in","text":"I cleared my interview!"},{"from":"out","text":"You *slayed* it!"}]},
+ {"type":"genz_end","question":"Which one do YOU use?","line2":"Comment below!","pose":"raising_hand"}
+]}
