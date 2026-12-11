@@ -24,7 +24,15 @@ Spec types (keep text short: these are big-type designs):
               "chat":[{"from":"in","text":"How was the movie?"},{"from":"out","text":"Bro, it was *fire*!"}]}
            Gen Z types use the girl character; poses = files in girl/ (tipping_hand, raising_hand, shrugging, facepalming,
            gesturing_ok, gesturing_no, pouting, frowning, technologist, heart_hands, dancing). Limits are in templates_genz.py.
- carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-7 slides)
+ "Cards" carousels (templates_cards.py; limits in its docstrings) - always end with an "app" slide:
+ photo_cover {"type":"photo_cover","title1":"Office","title2":"Slang","pose":"photo_ok"}
+ photo_card  {"type":"photo_card","n":1,"title":"Circle back","meaning":"To talk about something again later",
+              "pose":"photo_pointing","example":"Let's *circle back* to this after lunch."}
+ frame_cover {"type":"frame_cover","title":"Daily\nIdioms","theme":"purple"}   themes: purple, blue, teal, berry
+ frame_card  {"type":"frame_card","title":"Piece of cake","meaning":"Very easy","image":"objects/cake.png",
+              "example":"The test was a *piece of cake*.","theme":"purple"}
+ app         {"type":"app"} (white, for photo carousels) or {"type":"app","theme":"purple"} (frame carousels)
+ carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-8 slides)
 
 Optional top-level "handle": the tag text at the bottom of each image (default "@reel_speakverse").
 LinkedIn posts use "handle":"speakverse.in".
@@ -34,6 +42,7 @@ from PIL import Image
 from playwright.async_api import async_playwright
 import templates_v2 as T
 import templates_genz as G
+import templates_cards as C
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -54,6 +63,16 @@ def build(s):
         return G.ending(s["question"], s["line2"], pose=s.get("pose", "raising_hand"))
     if t == "genz_versus":
         return G.versus(s["label1"], s["text1"], s["label2"], s["text2"], pose=s.get("pose", "photo_surprised"), title=s.get("title"), chat=s.get("chat"))
+    if t == "photo_cover":
+        return C.photo_cover(s["title1"], s["title2"], s["pose"], seed=s.get("seed", 0))
+    if t == "photo_card":
+        return C.photo_card(s["n"], s["title"], s["meaning"], s["pose"], s["example"])
+    if t == "frame_cover":
+        return C.frame_cover(s["title"], theme=s.get("theme", "purple"))
+    if t == "frame_card":
+        return C.frame_card(s["title"], s["meaning"], s["image"], s["example"], theme=s.get("theme", "purple"))
+    if t == "app":
+        return C.app_slide(theme=s.get("theme"))
     raise SystemExit("unknown type " + t)
 
 

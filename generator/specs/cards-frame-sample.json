@@ -1,0 +1,9 @@
+{"type":"carousel","slides":[
+ {"type":"frame_cover","title":"Daily\nIdioms","theme":"purple"},
+ {"type":"frame_card","title":"Piece of cake","meaning":"Very easy","image":"objects/cake.png","example":"The interview was a *piece of cake*.","theme":"purple"},
+ {"type":"frame_card","title":"Under the weather","meaning":"Feeling a little ill","image":"objects/thermometer.png","example":"I'm feeling *under the weather*, so I'll stay home.","theme":"purple"},
+ {"type":"frame_card","title":"Cost an arm and a leg","meaning":"To be very expensive","image":"objects/money_wings.png","example":"That new phone *costs an arm and a leg*.","theme":"purple"},
+ {"type":"frame_card","title":"Hit the books","meaning":"To start studying hard","image":"objects/books.png","example":"Exams are next week, so I need to *hit the books*.","theme":"purple"},
+ {"type":"frame_card","title":"Break the ice","meaning":"To make people feel relaxed","image":"objects/ice.png","example":"He told a joke to *break the ice* at the meeting.","theme":"purple"},
+ {"type":"app","theme":"purple"}
+]}

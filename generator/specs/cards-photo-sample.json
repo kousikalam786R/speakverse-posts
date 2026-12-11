@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Office","title2":"Slang","pose":"photo_ok"},
+ {"type":"photo_card","n":1,"title":"Circle back","meaning":"To talk about something again later.","pose":"photo_pointing","example":"Let's *circle back* to this after lunch."},
+ {"type":"photo_card","n":2,"title":"Bandwidth","meaning":"Time or energy to deal with something.","pose":"photo_stressed","example":"I don't have the *bandwidth* for another project."},
+ {"type":"photo_card","n":3,"title":"Touch base","meaning":"To contact someone briefly.","pose":"photo_listening","example":"Let's *touch base* on Monday morning."},
+ {"type":"photo_card","n":4,"title":"Ping","meaning":"To send someone a quick message.","pose":"photo_me","example":"*Ping* me when you're free."},
+ {"type":"app"}
+]}
