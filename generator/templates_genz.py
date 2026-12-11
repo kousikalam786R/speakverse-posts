@@ -14,6 +14,8 @@ PINK = "#FF4D8D"
 LIME = "#DDF46A"
 LILAC = "#EDE4FF"
 BLUSH = "#FFE3EE"
+PHOTO_SCALE = 1.25
+PHOTOS = ["photo_cheer", "photo_surprised"]  # real Pexels photos (free licence), cut out
 POSES = ["tipping_hand", "raising_hand", "shrugging", "facepalming", "gesturing_ok", "gesturing_no",
          "pouting", "frowning", "technologist", "heart_hands", "dancing"]
 
@@ -45,9 +47,17 @@ def tag():
     return f'<div class="tag"><img src="logo.png" alt="">{e(V.HANDLE)}</div>'
 
 
-def girl(pose, size, right=None, left=None, bottom=-20):
+def girl(pose, size, right=None, left=None, bottom=-20, center=False):
+    """pose: a file name in girl/. 3D poses are square (size = width = height);
+    photo_* poses are real cut-out photos, drawn at height size*PHOTO_SCALE with natural width."""
     pos = f"right:{right}px" if right is not None else f"left:{left}px"
-    return f'<img class="girl" data-bleed src="girl/{e(pose)}.png" style="width:{size}px;height:{size}px;{pos};bottom:{bottom}px" alt="">'
+    if center:
+        pos = "left:50%;transform:translateX(-50%)"
+    if pose.startswith("photo_"):
+        dims = f"height:{int(size * PHOTO_SCALE)}px;width:auto"
+    else:
+        dims = f"width:{size}px;height:{size}px"
+    return f'<img class="girl" data-bleed src="girl/{e(pose)}.png" style="{dims};{pos};bottom:{bottom}px" alt="">'
 
 
 def cover(title1, title2, sub, pose="tipping_hand", cta="Swipe"):
@@ -55,10 +65,10 @@ def cover(title1, title2, sub, pose="tipping_hand", cta="Swipe"):
     body = f"""{tag()}
 <div style="position:absolute;left:80px;top:150px;right:80px">
  <div class="d" style="font-size:176px;line-height:.95">{e(title1)}<br><span style="color:{PINK}">{e(title2)}</span></div>
- <div class="pill" style="background:{LIME};font-size:40px;margin-top:40px">{e(sub)}</div>
+ <div class="pill" style="background:{LIME};font-size:40px;margin-top:40px;position:relative;z-index:3">{e(sub)}</div>
 </div>
 <div class="blob" data-bleed style="width:760px;height:760px;right:-120px;bottom:-260px"></div>
-{girl(pose, 760, right=0, bottom=-60)}
+{girl(pose, 640, right=-10, bottom=-60) if pose.startswith("photo_") else girl(pose, 760, right=0, bottom=-60)}
 <div class="pill" style="position:absolute;left:80px;bottom:70px;background:{VIOLET};color:#fff;font-size:36px">{e(cta)} &rarr;</div>"""
     return page(body)
 
@@ -68,21 +78,22 @@ def word(n, total, term, gloss, meaning, chat, pose="shrugging"):
     term <= 12 chars; gloss <= 22 chars (e.g. "= charm"); meaning <= 70 chars;
     chat: [{"from":"in"|"out","text":"..."}] 2-3 bubbles, <= 45 chars each; wrap the slang word in *stars* to highlight it.
     """
+    photo = pose.startswith("photo_")
     bubbles = ""
     for c in chat:
         t = e(c["text"])
         parts = t.split("*")
         t = "".join(f"<b>{p}</b>" if i % 2 else p for i, p in enumerate(parts))
-        bubbles += f'<div class="bub {"out" if c.get("from") == "out" else "in"}">{t}</div>'
+        bubbles += f'<div class="bub {"out" if c.get("from") == "out" else "in"}"{' style="max-width:590px"' if photo else ''}>{t}</div>'
     body = f"""{tag()}
 <div class="pill" style="position:absolute;left:80px;top:52px;background:#fff;font-size:30px">{n}/{total}</div>
 <div style="position:absolute;left:80px;right:80px;top:170px">
  <div class="d" style="font-size:168px;line-height:1">{e(term)}</div>
  <div style="font-size:58px;font-weight:700;color:{PINK};margin-top:18px">{e(gloss)}</div>
  <div style="font-family:Lora,serif;font-size:46px;line-height:1.4;color:#3A3550;margin-top:22px;max-width:900px">{e(meaning)}</div>
- <div style="display:flex;flex-direction:column;gap:26px;margin-top:56px;max-width:720px;position:relative;z-index:2">{bubbles}</div>
+ <div style="display:flex;flex-direction:column;gap:26px;margin-top:56px;max-width:{600 if photo else 720}px;position:relative;z-index:2">{bubbles}</div>
 </div>
-{girl(pose, 470, right=-20, bottom=-30)}"""
+{girl(pose, 560, right=10, bottom=-30) if photo else girl(pose, 470, right=-20, bottom=-30)}"""
     return page(body)
 
 
@@ -95,7 +106,7 @@ def ending(question, line2, pose="raising_hand", line3="Practise speaking on Spe
  <div style="font-size:36px;font-weight:500;margin-top:30px;color:#5B4C8A">{e(line3)}</div>
 </div>
 <div class="blob" data-bleed style="width:640px;height:640px;left:220px;bottom:-240px"></div>
-{girl(pose, 600, left=240, bottom=-40)}"""
+{girl(pose, 600, bottom=-40, center=True)}"""
     return page(body)
 
 
