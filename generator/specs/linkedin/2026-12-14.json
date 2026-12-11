@@ -1,1 +1,1 @@
-{"type":"product","label":"Product spotlight","headline":"Find a speaking partner in one tap","size":60,"sub":"See who's online, their level, and call when you're both ready.","points":["Live voice calls","Levels from A1 to C1","Accept or decline calls"],"screenshot":"screenshots/speaking-partners.png"}
+{"type":"product","label":"Product spotlight","headline":"Find a speaking partner in one tap","size":96,"screenshot":"screenshots/speaking-partners.png","objects":["telephone_receiver","sparkles","speech_balloon"]}

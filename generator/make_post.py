@@ -53,7 +53,7 @@ async def render(pages, out, name):
             await pg.goto("file://" + path)
             await pg.evaluate("document.fonts.ready")
             await pg.wait_for_timeout(250)
-            over = await pg.evaluate("""() => [...document.querySelectorAll('div,span')].some(el => {
+            over = await pg.evaluate("""() => [...document.querySelectorAll('div:not([data-bleed]):not([data-bleed] *),span')].some(el => {
                 const r = el.getBoundingClientRect(); return r.right > innerWidth + 1 || r.bottom > innerHeight + 1; })""")
             if over:
                 print(f"WARNING: slide {i} has content outside the frame - shorten the text", file=sys.stderr)

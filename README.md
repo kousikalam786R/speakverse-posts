@@ -17,6 +17,6 @@ Fonts: Poppins (SIL Open Font License 1.1).
 LinkedIn presents SpeakVerse as a product and company, NOT English tips (those belong to Instagram/Facebook).
 3 posts a week at 9:30 AM IST: Mon product spotlight · Wed who it's for (use cases) · Fri building SpeakVerse
 (milestones, updates, product decisions, teachers and institutes).
-- Design: "Brand" cards (Poppins, deep blue, yellow label, phone mockup) – `generator/make_linkedin.py`
+- Design: "Sky" cards (sky-blue clouds or night blue, Nunito Black headlines, big tilted phone, 3D Fluent emoji from `generator/objects/linkedin/`) – `generator/make_linkedin.py`
 - Real app screenshots: `generator/screenshots/`
 - `posts/linkedin/<date>/` images · `posts/linkedin/log.csv` log · `generator/specs/linkedin/` specs
