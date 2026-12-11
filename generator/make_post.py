@@ -20,7 +20,8 @@ Spec types (keep text short: these are big-type designs):
  genz_word   {"type":"genz_word","n":1,"total":5,"term":"Rizz","gloss":"= charm","meaning":"...","pose":"shrugging",
               "chat":[{"from":"in","text":"How did he get her number?"},{"from":"out","text":"Bro has serious *rizz*."}]}
  genz_end    {"type":"genz_end","question":"Which one do YOU use?","line2":"Comment below","pose":"raising_hand"}
- genz_versus {"type":"genz_versus","label1":"Normal","text1":"That's great!","label2":"Gen Z","text2":"That's fire!","pose":"gesturing_ok"}
+ genz_versus {"type":"genz_versus","label1":"Normal","text1":"That's great!","label2":"Gen Z","text2":"That's fire!","pose":"photo_surprised",
+              "chat":[{"from":"in","text":"How was the movie?"},{"from":"out","text":"Bro, it was *fire*!"}]}
            Gen Z types use the girl character; poses = files in girl/ (tipping_hand, raising_hand, shrugging, facepalming,
            gesturing_ok, gesturing_no, pouting, frowning, technologist, heart_hands, dancing). Limits are in templates_genz.py.
  carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-7 slides)
@@ -52,7 +53,7 @@ def build(s):
     if t == "genz_end":
         return G.ending(s["question"], s["line2"], pose=s.get("pose", "raising_hand"))
     if t == "genz_versus":
-        return G.versus(s["label1"], s["text1"], s["label2"], s["text2"], pose=s.get("pose", "tipping_hand"), title=s.get("title"))
+        return G.versus(s["label1"], s["text1"], s["label2"], s["text2"], pose=s.get("pose", "photo_surprised"), title=s.get("title"), chat=s.get("chat"))
     raise SystemExit("unknown type " + t)
 
 

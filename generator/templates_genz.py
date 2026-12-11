@@ -110,8 +110,18 @@ def ending(question, line2, pose="raising_hand", line3="Practise speaking on Spe
     return page(body)
 
 
-def versus(label1, text1, label2, text2, pose="tipping_hand", title=None):
-    """Normal vs Gen Z single post. labels <= 12 chars; texts <= 30 chars."""
+def bubbles_html(chat, maxw=590):
+    out = ""
+    for c in chat:
+        parts = e(c["text"]).split("*")
+        t = "".join(f"<b>{p}</b>" if i % 2 else p for i, p in enumerate(parts))
+        out += f'<div class="bub {"out" if c.get("from") == "out" else "in"}" style="max-width:{maxw}px">{t}</div>'
+    return out
+
+
+def versus(label1, text1, label2, text2, pose="photo_surprised", title=None, chat=None):
+    """Normal vs Gen Z single post. labels <= 12 chars; text1 <= 22 chars; text2 <= 18 chars;
+    chat: optional 2 bubbles (<= 32 chars each, *stars* highlight) shown bottom-left as an example."""
     head = f'<div class="d" style="font-size:64px;margin-bottom:40px">{e(title)}</div>' if title else ""
     body = f"""{tag()}
 <div style="position:absolute;left:80px;right:80px;top:170px">{head}
@@ -120,5 +130,6 @@ def versus(label1, text1, label2, text2, pose="tipping_hand", title=None):
  <div class="pill" style="background:{PINK};color:#fff;font-size:38px">{e(label2)}</div>
  <div class="d" style="font-size:104px;line-height:1.05;margin-top:22px;max-width:620px">{e(text2)}</div>
 </div>
-{girl(pose, 470, right=-20, bottom=-30)}"""
+{girl(pose, 600, right=-10, bottom=-30) if pose.startswith("photo_") else girl(pose, 520, right=-20, bottom=-30)}
+{f'<div style="position:absolute;left:80px;bottom:110px;width:600px;display:flex;flex-direction:column;gap:22px;z-index:2">{bubbles_html(chat, 560)}</div>' if chat else ""}"""
     return page(body)
