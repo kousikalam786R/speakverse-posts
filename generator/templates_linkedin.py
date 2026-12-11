@@ -60,13 +60,13 @@ def product(label, headline, sub=None, points=None, screenshot=None, size=68):
     headline <= 40 chars, sub <= 90, up to 3 points of <= 34 chars each."""
     if not screenshot:
         return headline_card(label, headline, sub, points, size=size + 8)
-    text = (f'<div style="position:absolute;left:80px;top:96px;width:520px">'
+    text = (f'<div style="position:absolute;left:80px;top:0;bottom:150px;width:500px;display:flex;flex-direction:column;justify-content:center"><div>'
             f'<div class="label">{e(label)}</div>'
             f'<div class="h1" style="font-size:{size}px;margin-top:40px">{e(headline)}</div>'
             + (f'<div class="sub" style="font-size:31px;margin-top:28px">{e(sub)}</div>' if sub else "")
             + (f'<div style="margin-top:20px">{points_html(points or [], 29)}</div>' if points else "")
-            + '</div>')
-    phone = (f'<div class="phone" style="left:630px;top:150px;width:372px;height:790px">'
+            + '</div></div>')
+    phone = (f'<div class="phone" style="left:604px;top:112px;width:416px;height:916px">'
              f'<img src="{e(screenshot)}" alt=""></div>')
     return page(text + phone + foot())
 
