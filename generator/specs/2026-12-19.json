@@ -1,0 +1,9 @@
+{"type":"carousel","slides":[
+ {"type":"frame_cover","title":"Christmas\nVocabulary","theme":"berry"},
+ {"type":"frame_card","title":"Christmas Eve","meaning":"24 December, the day before Christmas","image":"objects/christmas_tree.png","example":"We decorate the tree on *Christmas Eve*.","theme":"berry"},
+ {"type":"frame_card","title":"Secret Santa","meaning":"A gift game where you get a secret name","image":"objects/santa.png","example":"I got my boss in our *Secret Santa*!","theme":"berry"},
+ {"type":"frame_card","title":"Exchange gifts","meaning":"To give presents to each other","image":"objects/gift.png","example":"We *exchange gifts* on Christmas Day.","theme":"berry"},
+ {"type":"frame_card","title":"Boxing Day","meaning":"26 December, the day after Christmas","image":"objects/cricket.png","example":"Fans love the *Boxing Day* Test match.","theme":"berry"},
+ {"type":"frame_card","title":"Festive season","meaning":"A season of holidays and celebrations","image":"objects/party_popper.png","example":"Shops are packed in the *festive season*.","theme":"berry"},
+ {"type":"app","theme":"berry"}
+]}
