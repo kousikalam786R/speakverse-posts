@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Ways to say","title2":"\"Thank you\"","pose":"photo_peace"},
+ {"type":"photo_card","n":1,"title":"Thanks a million","meaning":"A very warm way to say thank you.","pose":"photo_cheer","example":"*Thanks a million* for the lovely gift!"},
+ {"type":"photo_card","n":2,"title":"I owe you one","meaning":"I'll do a favour for you in return.","pose":"photo_pointing","example":"You finished my slides? *I owe you one*!"},
+ {"type":"photo_card","n":3,"title":"Lifesaver","meaning":"Someone who helps you just when you need it.","pose":"photo_surprised","example":"Got my charger? *You're a lifesaver*!"},
+ {"type":"photo_card","n":4,"title":"Much appreciated","meaning":"A short, polite thanks for emails and messages.","pose":"photo_ok","example":"Thanks for the help. *Much appreciated*!"},
+ {"type":"app"}
+]}
