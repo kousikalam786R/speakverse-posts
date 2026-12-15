@@ -31,8 +31,11 @@ Spec types (keep text short: these are big-type designs):
  frame_cover {"type":"frame_cover","title":"Daily\nIdioms","theme":"purple"}   themes: purple, blue, teal, berry
  frame_card  {"type":"frame_card","title":"Piece of cake","meaning":"Very easy","image":"objects/cake.png",
               "example":"The test was a *piece of cake*.","theme":"purple"}
+ list_cover  {"type":"list_cover","questions":["Spill the beans?","In a pickle?"],"subtitle":"Food idioms you'll actually hear","pose":"photo_surprised","part":1}
+ list_card   {"type":"list_card","n":1,"total":8,"title":"Spill the beans","meaning":"To tell a secret.","example":"Come on, spill the beans! Who's the new boss?","image":"objects/beans.png"}
+             (list carousel = list_cover + 8 list_card + app = 10 slides, the maximum)
  app         {"type":"app"} (white, for photo carousels) or {"type":"app","theme":"purple"} (frame carousels)
- carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-8 slides)
+ carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-10 slides MAX: Buffer/Instagram carousels take at most 10 images)
 
 Optional top-level "handle": the tag text at the bottom of each image (default "@reel_speakverse").
 LinkedIn posts use "handle":"speakverse.in".
@@ -71,6 +74,10 @@ def build(s):
         return C.frame_cover(s["title"], theme=s.get("theme", "purple"))
     if t == "frame_card":
         return C.frame_card(s["title"], s["meaning"], s["image"], s["example"], theme=s.get("theme", "purple"))
+    if t == "list_cover":
+        return C.list_cover(s["questions"], s["subtitle"], s["pose"], part=s.get("part"))
+    if t == "list_card":
+        return C.list_card(s["n"], s["total"], s["title"], s["meaning"], s["example"], s["image"])
     if t == "app":
         return C.app_slide(theme=s.get("theme"))
     raise SystemExit("unknown type " + t)

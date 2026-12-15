@@ -155,3 +155,41 @@ def app_slide(theme=None):
  </div></div>"""
     body = (FRAME if dark else blobs(1)) + phone + store
     return page(body, frame_bg(theme) if dark else "#FFFFFF")
+
+
+# ---------------------------------------------------------------------------
+# List carousels (long, simple 8-10 item series; white slides, bold title,
+# meaning, example in red italics, a 3D object picture). Cover = question-style
+# title + a cut-out photo + "(Part N)" + Swipe.
+RED = "#C0392B"
+
+
+def list_cover(questions, subtitle, pose, part=None):
+    """questions: 2-3 short phrases ending in '?', each <= 22 chars; subtitle <= 40 chars; pose = photo_* file."""
+    q = "<br>".join(e(x) for x in questions)
+    part_html = f'<div style="font-size:34px;color:#333;margin-top:34px">(Part {e(str(part))})</div>' if part else ""
+    body = f"""
+<div style="position:absolute;left:80px;top:110px;right:80px;font-size:92px;font-weight:700;line-height:1.12;color:#111;letter-spacing:-1px">{q}</div>
+<div style="position:absolute;left:80px;top:560px;width:430px;font-size:40px;line-height:1.35;color:#222">{e(subtitle)}{part_html}</div>
+<img data-bleed src="girl/{e(pose)}.png" alt="" style="position:absolute;right:0;bottom:0;height:820px;width:560px;object-fit:contain;object-position:right bottom">
+<div style="position:absolute;left:80px;bottom:90px;display:flex;align-items:center;gap:14px;font-size:38px;font-weight:700;color:#111">
+ Swipe <svg width="46" height="30" viewBox="0 0 46 30"><path d="M2 15h38M28 3l12 12-12 12" stroke="#111" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div style="position:absolute;left:80px;top:52px;display:flex;align-items:center;gap:10px;font-size:26px;font-weight:500;color:#444">
+ <img src="logo.png" style="width:36px;height:40px;object-fit:contain" alt="">@reel_speakverse</div>"""
+    return page(body, "#FFFFFF")
+
+
+def list_card(n, total, title, meaning, example, image):
+    """One item. title <= 24 chars; meaning <= 70 chars; example <= 80 chars (no stars needed); image = objects/<file>.png."""
+    body = f"""
+<div style="position:absolute;right:70px;top:60px;font-size:26px;font-weight:500;color:#999">{n}/{total}</div>
+<div style="position:absolute;left:80px;right:80px;top:110px">
+ <div style="font-size:72px;font-weight:700;color:#111;line-height:1.1;letter-spacing:-1px">{e(title)}</div>
+ <div style="font-size:40px;color:#333;margin-top:22px;line-height:1.4">{e(meaning)}</div>
+ <div style="font-size:40px;color:{RED};font-style:italic;margin-top:26px;line-height:1.4">&ldquo;{e(example)}&rdquo;</div>
+</div>
+<img src="{e(image)}" alt="" style="position:absolute;left:50%;bottom:150px;transform:translateX(-50%);width:460px;height:460px;object-fit:contain;
+ filter:drop-shadow(0 22px 26px rgba(0,0,0,.18))">
+<div style="position:absolute;left:80px;bottom:60px;display:flex;align-items:center;gap:10px;font-size:24px;color:#888">
+ <img src="logo.png" style="width:30px;height:33px;object-fit:contain" alt="">@reel_speakverse</div>"""
+    return page(body, "#FFFFFF")
