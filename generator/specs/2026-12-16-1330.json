@@ -1,0 +1,9 @@
+{"type":"carousel","slides":[
+ {"type":"frame_cover","title":"Time\nIdioms","theme":"purple"},
+ {"type":"frame_card","title":"Once in a blue moon","meaning":"Very rarely","image":"objects/full_moon.png","example":"I eat junk food only *once in a blue moon*.","theme":"purple"},
+ {"type":"frame_card","title":"In the nick of time","meaning":"Just before it was too late","image":"objects/alarm_clock.png","example":"We got there *in the nick of time*!","theme":"purple"},
+ {"type":"frame_card","title":"Around the clock","meaning":"All day and all night","image":"objects/clock.png","example":"This shop is open *around the clock*.","theme":"purple"},
+ {"type":"frame_card","title":"Call it a day","meaning":"To stop working for today","image":"objects/briefcase.png","example":"It's 8 p.m. Let's *call it a day*.","theme":"purple"},
+ {"type":"frame_card","title":"Better late than never","meaning":"It's good that it finally happened","image":"objects/snail.png","example":"You finally replied! *Better late than never*.","theme":"purple"},
+ {"type":"app","theme":"purple"}
+]}
