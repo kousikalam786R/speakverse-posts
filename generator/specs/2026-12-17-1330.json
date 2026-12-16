@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Phone","title2":"Phrases","pose":"photo_listening"},
+ {"type":"photo_card","n":1,"title":"Speaking!","meaning":"Yes, I'm the person you asked for.","pose":"photo_me","example":"Can I talk to Rahul? Yes, *speaking*!"},
+ {"type":"photo_card","n":2,"title":"Hold on","meaning":"Please wait for a moment.","pose":"photo_reach","example":"*Hold on*, let me get a pen."},
+ {"type":"photo_card","n":3,"title":"Breaking up","meaning":"Your voice keeps cutting out (bad signal).","pose":"photo_cringe","example":"You're *breaking up*. Can you hear me?"},
+ {"type":"photo_card","n":4,"title":"Call you back","meaning":"To phone someone again a little later.","pose":"photo_ok","example":"I'm driving right now. Can I *call you back*?"},
+ {"type":"app"}
+]}
