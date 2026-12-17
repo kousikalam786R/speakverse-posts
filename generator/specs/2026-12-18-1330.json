@@ -1,0 +1,12 @@
+{"type":"carousel","slides":[
+ {"type":"list_cover","questions":["Spill the beans?","In a pickle?","Not your cup of tea?"],"subtitle":"Food idioms you'll actually hear in English","pose":"photo_surprised","part":1},
+ {"type":"list_card","n":1,"total":8,"title":"Spill the beans","meaning":"To tell a secret.","example":"Come on, spill the beans! Who's the new manager?","image":"objects/beans.png"},
+ {"type":"list_card","n":2,"total":8,"title":"In a pickle","meaning":"In a difficult or awkward situation.","example":"I missed the last bus, so I'm in a bit of a pickle.","image":"objects/cucumber.png"},
+ {"type":"list_card","n":3,"total":8,"title":"Bring home the bacon","meaning":"To earn money for your family.","example":"Both my parents work hard to bring home the bacon.","image":"objects/bacon.png"},
+ {"type":"list_card","n":4,"total":8,"title":"With a pinch of salt","meaning":"Don't believe something completely.","example":"Take his stories with a pinch of salt.","image":"objects/salt.png"},
+ {"type":"list_card","n":5,"total":8,"title":"The apple of my eye","meaning":"A person you love very much.","example":"My little niece is the apple of my eye.","image":"objects/apple.png"},
+ {"type":"list_card","n":6,"total":8,"title":"Butter someone up","meaning":"To be extra nice to get something.","example":"He's buttering up the boss before asking for leave.","image":"objects/butter.png"},
+ {"type":"list_card","n":7,"total":8,"title":"Walk on eggshells","meaning":"To be very careful not to upset someone.","example":"After the argument, we were all walking on eggshells.","image":"objects/egg.png"},
+ {"type":"list_card","n":8,"total":8,"title":"Not my cup of tea","meaning":"Not something I like.","example":"Horror films are not really my cup of tea.","image":"objects/teacup.png"},
+ {"type":"app"}
+]}
