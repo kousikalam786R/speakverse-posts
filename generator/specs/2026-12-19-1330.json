@@ -1,0 +1,9 @@
+{"type":"carousel","slides":[
+ {"type":"frame_cover","title":"Phrasal Verbs\nwith TAKE","theme":"blue"},
+ {"type":"frame_card","title":"Take off","meaning":"When a plane leaves the ground","image":"objects/airplane_departure.png","example":"Our flight *takes off* at 6 a.m.","theme":"blue"},
+ {"type":"frame_card","title":"Take up","meaning":"To start a new hobby or activity","image":"objects/guitar.png","example":"I've *taken up* the guitar this year.","theme":"blue"},
+ {"type":"frame_card","title":"Take over","meaning":"To take control of something","image":"objects/crown.png","example":"She *took over* the team last month.","theme":"blue"},
+ {"type":"frame_card","title":"Take down","meaning":"To write something down","image":"objects/memo.png","example":"Let me *take down* your number.","theme":"blue"},
+ {"type":"frame_card","title":"Take care of","meaning":"To look after someone or something","image":"objects/potted_plant.png","example":"Can you *take care of* my plants?","theme":"blue"},
+ {"type":"app","theme":"blue"}
+]}
