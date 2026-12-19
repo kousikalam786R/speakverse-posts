@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Friendship","title2":"Slang","pose":"photo_cheer"},
+ {"type":"photo_card","n":1,"title":"Bestie","meaning":"Your best friend.","pose":"photo_peace","example":"I'm going shopping with my *bestie*."},
+ {"type":"photo_card","n":2,"title":"Squad","meaning":"Your close group of friends.","pose":"photo_bunny","example":"The whole *squad* is coming tonight!"},
+ {"type":"photo_card","n":3,"title":"Ride or die","meaning":"A loyal friend who supports you no matter what.","pose":"photo_reach","example":"She's been my *ride or die* since school."},
+ {"type":"photo_card","n":4,"title":"Third wheel","meaning":"The extra person out with a couple.","pose":"photo_shy","example":"I don't want to be the *third wheel*."},
+ {"type":"app"}
+]}

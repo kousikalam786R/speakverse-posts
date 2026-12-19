@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Ways to say","title2":"\"I'm tired\"","pose":"photo_pout"},
+ {"type":"photo_card","n":1,"title":"I'm worn out","meaning":"Very tired after a lot of work or activity.","pose":"photo_proud","example":"Three meetings in a row! *I'm worn out*."},
+ {"type":"photo_card","n":2,"title":"Running on empty","meaning":"You have almost no energy left.","pose":"photo_stressed","example":"I slept four hours. I'm *running on empty*."},
+ {"type":"photo_card","n":3,"title":"I'm beat","meaning":"A casual way to say you're very tired.","pose":"photo_unbothered","example":"No movie tonight, sorry. *I'm beat*."},
+ {"type":"photo_card","n":4,"title":"Dead on my feet","meaning":"So tired you can hardly stand.","pose":"photo_cringe","example":"After the wedding, I was *dead on my feet*."},
+ {"type":"app"}
+]}
