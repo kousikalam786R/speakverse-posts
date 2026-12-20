@@ -1,0 +1,12 @@
+{"type":"carousel","slides":[
+ {"type":"list_cover","questions":["Prepone?","Do the needful?","Out of station?"],"subtitle":"What the rest of the world says instead","pose":"photo_listening"},
+ {"type":"list_card","n":1,"total":8,"title":"Bring forward","meaning":"Instead of \"prepone\": move to an earlier time.","example":"Can we bring the meeting forward?","image":"objects/calendar.png"},
+ {"type":"list_card","n":2,"total":8,"title":"Please take care of it","meaning":"Instead of \"do the needful\": a clearer, more polite request.","example":"Files attached. Please take care of it.","image":"objects/clipboard.png"},
+ {"type":"list_card","n":3,"total":8,"title":"Get back to me","meaning":"Instead of \"revert\", which means \"go back to an earlier state\".","example":"Please get back to me by Friday.","image":"objects/envelope.png"},
+ {"type":"list_card","n":4,"total":8,"title":"Out of town","meaning":"Instead of \"out of station\": away from home for a few days.","example":"Sorry, I'm out of town until Monday.","image":"objects/luggage.png"},
+ {"type":"list_card","n":5,"total":8,"title":"Graduated","meaning":"Instead of \"passed out\". To most people, that means you fainted!","example":"I graduated from college in 2022.","image":"objects/graduation_cap.png"},
+ {"type":"list_card","n":6,"total":8,"title":"Cousin","meaning":"Instead of \"cousin brother\" or \"cousin sister\".","example":"My cousin is visiting us this weekend.","image":"objects/people_hugging.png"},
+ {"type":"list_card","n":7,"total":8,"title":"Kill time","meaning":"Instead of \"timepass\": keep busy while waiting for something.","example":"We played cards to kill time at the airport.","image":"objects/hourglass.png"},
+ {"type":"list_card","n":8,"total":8,"title":"I have a question","meaning":"Instead of \"I have a doubt\", which means \"I'm not sure it's true\".","example":"Sir, I have a question about the homework.","image":"objects/question_mark.png"},
+ {"type":"app"}
+]}
