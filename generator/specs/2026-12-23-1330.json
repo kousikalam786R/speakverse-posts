@@ -1,0 +1,9 @@
+{"type":"carousel","slides":[
+ {"type":"frame_cover","title":"Weather\nIdioms","theme":"teal"},
+ {"type":"frame_card","title":"Under the weather","meaning":"Feeling a little ill","image":"objects/thermometer.png","example":"I'm feeling *under the weather* today.","theme":"teal"},
+ {"type":"frame_card","title":"Break the ice","meaning":"To help people relax when they first meet","image":"objects/ice.png","example":"A fun game helped *break the ice*.","theme":"teal"},
+ {"type":"frame_card","title":"Storm in a teacup","meaning":"A big fuss about something small","image":"objects/teacup.png","example":"Relax, it's just *a storm in a teacup*.","theme":"teal"},
+ {"type":"frame_card","title":"Steal my thunder","meaning":"To take the attention someone else deserved","image":"objects/cloud_lightning.png","example":"Hey, it's my news! Don't *steal my thunder*.","theme":"teal"},
+ {"type":"frame_card","title":"Take a rain check","meaning":"To say no now, but maybe another time","image":"objects/umbrella_rain.png","example":"Can I *take a rain check* on dinner?","theme":"teal"},
+ {"type":"app","theme":"teal"}
+]}
