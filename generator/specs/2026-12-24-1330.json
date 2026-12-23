@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Small Talk","title2":"Phrases","pose":"photo_bunny"},
+ {"type":"photo_card","n":1,"title":"How's it going?","meaning":"A friendly, casual way to ask \"How are you?\"","pose":"photo_ok","example":"Hey Priya! *How's it going?*"},
+ {"type":"photo_card","n":2,"title":"What do you do?","meaning":"A polite way to ask about someone's job.","pose":"photo_listening","example":"Nice to meet you! So, *what do you do?*"},
+ {"type":"photo_card","n":3,"title":"Small world!","meaning":"Said when you find a surprising connection.","pose":"photo_surprised","example":"You know Arjun too? *Small world!*"},
+ {"type":"photo_card","n":4,"title":"Lovely chatting","meaning":"A warm, polite way to end a conversation.","pose":"photo_peace","example":"I should go now. It was *lovely chatting* with you!"},
+ {"type":"app"}
+]}
