@@ -1,0 +1,54 @@
+{
+ "type": "carousel",
+ "slides": [
+  {
+   "type": "frame_cover",
+   "title": "What's the\nDifference?",
+   "theme": "berry"
+  },
+  {
+   "type": "frame_card",
+   "title": "Borrow vs Lend",
+   "meaning": "Borrow = take. Lend = give.",
+   "image": "objects/books.png",
+   "example": "I *borrowed* her book. She *lent* it to me.",
+   "theme": "berry"
+  },
+  {
+   "type": "frame_card",
+   "title": "Say vs Tell",
+   "meaning": "Tell needs a person: tell me, tell her",
+   "image": "objects/speech_balloon.png",
+   "example": "She *said* hi, then *told me* the news.",
+   "theme": "berry"
+  },
+  {
+   "type": "frame_card",
+   "title": "Fun vs Funny",
+   "meaning": "Fun = enjoyable. Funny = makes you laugh.",
+   "image": "objects/tears_of_joy.png",
+   "example": "The trip was *fun*. The jokes were *funny*.",
+   "theme": "berry"
+  },
+  {
+   "type": "frame_card",
+   "title": "Lose vs Loose",
+   "meaning": "Lose = can't find. Loose = not tight.",
+   "image": "objects/key.png",
+   "example": "My ring is *loose*. I don't want to *lose* it!",
+   "theme": "berry"
+  },
+  {
+   "type": "frame_card",
+   "title": "Since vs For",
+   "meaning": "Since = a starting point. For = how long.",
+   "image": "objects/calendar.png",
+   "example": "I've lived here *since* 2020, so *for* six years.",
+   "theme": "berry"
+  },
+  {
+   "type": "app",
+   "theme": "berry"
+  }
+ ]
+}

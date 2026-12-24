@@ -1,0 +1,91 @@
+{
+ "type": "carousel",
+ "slides": [
+  {
+   "type": "list_cover",
+   "questions": [
+    "Couch potato?",
+    "Go bananas?",
+    "The big cheese?"
+   ],
+   "subtitle": "More food idioms you'll actually hear",
+   "pose": "photo_pointing",
+   "part": 2
+  },
+  {
+   "type": "list_card",
+   "n": 1,
+   "total": 8,
+   "title": "Couch potato",
+   "meaning": "Someone who sits and watches TV a lot.",
+   "example": "On Sundays, I turn into a total couch potato.",
+   "image": "objects/potato.png"
+  },
+  {
+   "type": "list_card",
+   "n": 2,
+   "total": 8,
+   "title": "Cool as a cucumber",
+   "meaning": "Very calm, even under pressure.",
+   "example": "She stayed cool as a cucumber in the exam.",
+   "image": "objects/cucumber.png"
+  },
+  {
+   "type": "list_card",
+   "n": 3,
+   "total": 8,
+   "title": "Go bananas",
+   "meaning": "To get very excited (or very angry).",
+   "example": "The crowd went bananas when India won.",
+   "image": "objects/banana.png"
+  },
+  {
+   "type": "list_card",
+   "n": 4,
+   "total": 8,
+   "title": "Sell like hot cakes",
+   "meaning": "To sell very quickly.",
+   "example": "The new phones are selling like hot cakes.",
+   "image": "objects/pancakes.png"
+  },
+  {
+   "type": "list_card",
+   "n": 5,
+   "total": 8,
+   "title": "Bread and butter",
+   "meaning": "Your main way of earning money.",
+   "example": "Teaching is my bread and butter.",
+   "image": "objects/bread.png"
+  },
+  {
+   "type": "list_card",
+   "n": 6,
+   "total": 8,
+   "title": "The big cheese",
+   "meaning": "The most important person in a group.",
+   "example": "Be on time. The big cheese is coming.",
+   "image": "objects/cheese.png"
+  },
+  {
+   "type": "list_card",
+   "n": 7,
+   "total": 8,
+   "title": "Cry over spilt milk",
+   "meaning": "To be upset about what you can't change.",
+   "example": "It's done. No use crying over spilt milk.",
+   "image": "objects/milk.png"
+  },
+  {
+   "type": "list_card",
+   "n": 8,
+   "total": 8,
+   "title": "In a nutshell",
+   "meaning": "In a few words; briefly.",
+   "example": "In a nutshell, we need more time.",
+   "image": "objects/peanuts.png"
+  },
+  {
+   "type": "app"
+  }
+ ]
+}
