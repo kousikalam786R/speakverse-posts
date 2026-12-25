@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Ways to say","title2":"\"Congrats!\"","pose":"photo_ok"},
+ {"type":"photo_card","n":1,"title":"Well done!","meaning":"Great job! You did something well.","pose":"photo_cheer","example":"You passed the exam? *Well done*!"},
+ {"type":"photo_card","n":2,"title":"Hats off to you!","meaning":"I really respect what you did.","pose":"photo_proud","example":"You ran a marathon? *Hats off to you*!"},
+ {"type":"photo_card","n":3,"title":"You nailed it!","meaning":"You did it perfectly.","pose":"photo_peace","example":"Your speech was amazing. *You nailed it*!"},
+ {"type":"photo_card","n":4,"title":"I'm so happy for you!","meaning":"A warm reply to someone's good news.","pose":"photo_reach","example":"You got the job? *I'm so happy for you*!"},
+ {"type":"app"}
+]}
