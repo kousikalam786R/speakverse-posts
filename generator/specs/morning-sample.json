@@ -1,0 +1,6 @@
+{"type":"carousel","slides":[
+ {"type":"note","title":"COMMON MISTAKE","pairs":[{"label":"Don't say","tone":"peach","text":"I am agree."},{"label":"Say this","tone":"sage","text":"I agree."}]},
+ {"type":"note","title":"WHY?","pairs":[{"label":"The rule","tone":"butter","text":"Agree is a verb. No am needed."},{"label":"Same with","tone":"lilac","text":"I like it. (not I am like it)"}]},
+ {"type":"note","title":"USE IT LIKE THIS","pairs":[{"label":"Agree","tone":"sage","text":"I agree with you."},{"label":"Disagree","tone":"peach","text":"I don't agree."},{"label":"Ask","tone":"blue","text":"Do you agree?"}]},
+ {"type":"cta"}
+]}

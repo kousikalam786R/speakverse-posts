@@ -35,6 +35,7 @@ Spec types (keep text short: these are big-type designs):
  list_card   {"type":"list_card","n":1,"total":8,"title":"Spill the beans","meaning":"To tell a secret.","example":"Come on, spill the beans! Who's the new boss?","image":"objects/beans.png"}
              (list carousel = list_cover + 8 list_card + app = 10 slides, the maximum)
  app         {"type":"app"} (white, for photo carousels) or {"type":"app","theme":"purple"} (frame carousels)
+ cta       {"type":"cta"}  closing slide "Download SpeakVerse / Talk with real people" (Notes style); every 9 AM carousel ends with it
  carousel  {"type":"carousel","slides":[<any of the above specs>, ...]}  (2-10 slides MAX: Buffer/Instagram carousels take at most 10 images)
 
 Optional top-level "handle": the tag text at the bottom of each image (default "@reel_speakverse").
@@ -74,6 +75,8 @@ def build(s):
         return C.frame_cover(s["title"], theme=s.get("theme", "purple"))
     if t == "frame_card":
         return C.frame_card(s["title"], s["meaning"], s["image"], s["example"], theme=s.get("theme", "purple"))
+    if t == "cta":
+        return T.cta(**{k: s[k] for k in ("headline", "sub") if k in s})
     if t == "list_cover":
         return C.list_cover(s["questions"], s["subtitle"], s["pose"], part=s.get("part"))
     if t == "list_card":

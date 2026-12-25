@@ -98,3 +98,32 @@ def speaking(prompt, questions, label="60-second speaking challenge"):
 <span class="pill" style="align-self:flex-start;background:{TONES['sage']};font-size:46px">Record your answer on SpeakVerse</span>
 </div>{handle()}"""
     return page(body)
+
+
+def cta(headline="Talk with\nreal people", sub="Download SpeakVerse and practise spoken English on live voice calls.",
+        chat=("Hi! Where are you from?", "I'm from Kolkata. Nice to meet you!")):
+    """Closing slide of every morning carousel: Download SpeakVerse, talk with real people. No person shown."""
+    h = "<br>".join(html.escape(x) for x in headline.split("\n"))
+    btn = ("display:flex;align-items:center;gap:16px;height:96px;padding:0 30px;border-radius:20px;background:#111;color:#fff;"
+           "font-family:Lora,serif")
+    play = '<svg width="38" height="38" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9z" fill="#fff"/></svg>'
+    down = ('<svg width="38" height="38" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" stroke="#fff" '
+            'stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+    body = f"""
+<div style="position:absolute;left:80px;top:96px"><span class="pill" style="background:{TONES['butter']};font-size:34px;font-style:italic">Practise what you learnt</span></div>
+<div style="position:absolute;left:80px;right:80px;top:200px;font-family:Fraunces,serif;font-weight:900;font-size:128px;line-height:1.0;color:{DEEP};letter-spacing:-2px">{h}</div>
+<div style="position:absolute;left:80px;right:120px;top:480px;font-size:42px;line-height:1.4;color:#333">{html.escape(sub)}</div>
+<div style="position:absolute;left:80px;right:80px;top:650px;display:flex;flex-direction:column;gap:22px">
+ <div style="align-self:flex-start;max-width:640px;background:#fff;border-radius:34px 34px 34px 8px;padding:22px 32px;font-size:38px;box-shadow:0 6px 18px rgba(0,0,0,.08)">{html.escape(chat[0])}</div>
+ <div style="align-self:flex-end;max-width:640px;background:{DEEP};color:#fff;border-radius:34px 34px 8px 34px;padding:22px 32px;font-size:38px">{html.escape(chat[1])}</div>
+</div>
+<div style="position:absolute;left:80px;right:80px;bottom:170px;display:flex;align-items:center;justify-content:space-between">
+ <div style="display:flex;align-items:center;gap:18px;font-family:Fraunces,serif;font-weight:800;font-size:52px;color:{DEEP}">
+  <img src="logo.png" style="width:96px;height:104px;object-fit:contain" alt="">SpeakVerse</div>
+ <div style="display:flex;flex-direction:column;gap:16px">
+  <div style="{btn}">{play}<div><div style="font-size:18px">GET IT ON</div><div style="font-size:32px;font-weight:600;line-height:1">Google Play</div></div></div>
+  <div style="{btn}">{down}<div><div style="font-size:18px">Download on the</div><div style="font-size:32px;font-weight:600;line-height:1">App Store</div></div></div>
+ </div>
+</div>
+{handle()}"""
+    return page(body)
