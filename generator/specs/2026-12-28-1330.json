@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Money","title2":"Slang","pose":"photo_surprised"},
+ {"type":"photo_card","n":1,"title":"Broke","meaning":"Having no money at all.","pose":"photo_stressed","example":"Can't go out tonight. I'm *broke*!"},
+ {"type":"photo_card","n":2,"title":"Loaded","meaning":"Very rich.","pose":"photo_proud","example":"His uncle is *loaded*. He owns three hotels!"},
+ {"type":"photo_card","n":3,"title":"Splurge","meaning":"To spend a lot of money on a treat.","pose":"photo_cheer","example":"I got my bonus, so I'm going to *splurge* on new shoes."},
+ {"type":"photo_card","n":4,"title":"Rip-off","meaning":"Something that costs far too much.","pose":"photo_cringe","example":"₹500 for a cup of tea? What a *rip-off*!"},
+ {"type":"app"}
+]}

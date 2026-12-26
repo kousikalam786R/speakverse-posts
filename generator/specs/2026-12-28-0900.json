@@ -1,0 +1,6 @@
+{"type":"carousel","slides":[
+ {"type":"split","top":{"word":"Grateful","note":"(Word of the day)"},"bottom":{"word":"Thankful","note":"(Meaning)","extra":"“I'm truly grateful.”"},"image":"objects/smiling_face_with_hearts.png"},
+ {"type":"note","title":"MEANING","pairs":[{"label":"Means","tone":"blue","text":"Feeling thankful."},{"label":"Sounds like","tone":"butter","text":"GRAYT-ful"},{"label":"Opposite","tone":"peach","text":"Ungrateful"}]},
+ {"type":"note","title":"USE IT","pairs":[{"label":"For a thing","tone":"sage","text":"I'm grateful for my family."},{"label":"To a person","tone":"lilac","text":"I'm grateful to my teacher."},{"label":"Say thanks","tone":"blue","text":"Thanks, I'm so grateful!"}]},
+ {"type":"cta"}
+]}
