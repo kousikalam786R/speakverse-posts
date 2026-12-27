@@ -1,0 +1,12 @@
+{"type":"carousel","slides":[
+ {"type":"list_cover","questions":["When pigs fly?","Hold your horses?","A night owl?"],"subtitle":"Animal idioms you'll actually hear","pose":"photo_unbothered","part":1},
+ {"type":"list_card","n":1,"total":8,"title":"Let the cat out of the bag","meaning":"To tell a secret by mistake.","example":"Oops! I let the cat out of the bag.","image":"objects/cat_face.png"},
+ {"type":"list_card","n":2,"total":8,"title":"When pigs fly","meaning":"Something that will never happen.","example":"He'll say sorry when pigs fly.","image":"objects/pig_face.png"},
+ {"type":"list_card","n":3,"total":8,"title":"The elephant in the room","meaning":"A big problem nobody talks about.","example":"The budget is the elephant in the room.","image":"objects/elephant.png"},
+ {"type":"list_card","n":4,"total":8,"title":"Butterflies in my stomach","meaning":"Feeling nervous before something.","example":"Exam day! Butterflies in my stomach!","image":"objects/butterfly.png"},
+ {"type":"list_card","n":5,"total":8,"title":"Hold your horses","meaning":"Wait a moment; don't rush.","example":"Hold your horses! Let me finish first.","image":"objects/horse_face.png"},
+ {"type":"list_card","n":6,"total":8,"title":"A little bird told me","meaning":"I heard it from someone (secret source).","example":"A little bird told me it's your birthday!","image":"objects/bird.png"},
+ {"type":"list_card","n":7,"total":8,"title":"Night owl","meaning":"Someone who likes staying up late.","example":"I'm a night owl. I study best after 11 pm.","image":"objects/owl.png"},
+ {"type":"list_card","n":8,"total":8,"title":"Busy as a bee","meaning":"Very busy and working hard.","example":"Mum is busy as a bee before Diwali.","image":"objects/honeybee.png"},
+ {"type":"app"}
+]}

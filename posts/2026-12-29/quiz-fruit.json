@@ -1,0 +1,14 @@
+{
+ "title": "Can you name these 6 fruits in English?",
+ "subtitle": "Some are tricky! Answer before the timer ends!",
+ "items": [
+  {"image":"objects/pineapple.svg","word":"Pineapple","ipa":"/ˈpaɪn.æp.əl/","answer":"It's a pineapple."},
+  {"image":"objects/coconut.svg","word":"Coconut","ipa":"/ˈkəʊ.kə.nʌt/","answer":"It's a coconut."},
+  {"image":"objects/kiwi_fruit.svg","word":"Kiwi fruit","ipa":"/ˈkiː.wiː ˌfruːt/","answer":"It's a kiwi fruit.","tip":"Also just called a kiwi."},
+  {"image":"objects/pear.svg","word":"Pear","ipa":"/peə/","answer":"It's a pear.","tip":"Sounds like 'pair'!"},
+  {"image":"objects/cherries.svg","word":"Cherries","ipa":"/ˈtʃer.iz/","answer":"They're cherries."},
+  {"image":"objects/watermelon.svg","word":"Watermelon","ipa":"/ˈwɔː.təˌmel.ən/","answer":"It's a watermelon."}
+ ],
+ "outroTitle": "How many did you get right?",
+ "outroCta": "Practise speaking English every day with SpeakVerse. Link in bio."
+}

@@ -1,0 +1,6 @@
+{"type":"carousel","slides":[
+ {"type":"note","title":"COMMON MISTAKE","pairs":[{"label":"Don't say","tone":"peach","text":"I will return back tomorrow."},{"label":"Say this","tone":"sage","text":"I will return tomorrow."},{"label":"Or say","tone":"blue","text":"I'll be back tomorrow."}]},
+ {"type":"note","title":"WHY?","pairs":[{"label":"The rule","tone":"butter","text":"Return means come back."},{"label":"Same with","tone":"lilac","text":"Enter. (not enter inside)"}]},
+ {"type":"note","title":"USE IT LIKE THIS","pairs":[{"label":"Ask","tone":"blue","text":"When will you return?"},{"label":"Past","tone":"sage","text":"I returned home at 6."},{"label":"Request","tone":"butter","text":"Please return my book."}]},
+ {"type":"cta"}
+]}
