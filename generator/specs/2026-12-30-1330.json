@@ -1,0 +1,9 @@
+{"type":"carousel","slides":[
+ {"type":"frame_cover","title":"Success\nIdioms","theme":"purple"},
+ {"type":"frame_card","title":"Go the extra mile","meaning":"To do more than people expect","image":"objects/running_shoe.png","example":"She *goes the extra mile* at work.","theme":"purple"},
+ {"type":"frame_card","title":"The sky's the limit","meaning":"There's no limit to what you can achieve","image":"objects/rocket.png","example":"Work hard, and *the sky's the limit*!","theme":"purple"},
+ {"type":"frame_card","title":"On the right track","meaning":"Doing things that will lead to success","image":"objects/railway_track.png","example":"Your English is improving. You're *on the right track*!","theme":"purple"},
+ {"type":"frame_card","title":"Pass with flying colours","meaning":"To pass an exam easily, with high marks","image":"objects/graduation_cap.png","example":"Riya *passed with flying colours*!","theme":"purple"},
+ {"type":"frame_card","title":"Make it big","meaning":"To become very successful","image":"objects/trophy.png","example":"He wants to *make it big* in films.","theme":"purple"},
+ {"type":"app","theme":"purple"}
+]}

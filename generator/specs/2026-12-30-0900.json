@@ -1,0 +1,6 @@
+{"type":"carousel","slides":[
+ {"type":"note","title":"WHEN YOU SAY GOODBYE","pairs":[{"label":"Basic English","tone":"blue","text":"Bye! See you tomorrow."},{"label":"Fluent English","tone":"sage","text":"Great to see you. Take care!"},{"label":"Casual English","tone":"butter","text":"Catch you later!"}]},
+ {"type":"note","title":"WHEN TO USE WHICH","pairs":[{"label":"Basic","tone":"blue","text":"Safe everywhere."},{"label":"Fluent","tone":"sage","text":"Work and new people."},{"label":"Casual","tone":"butter","text":"Friends and family."}]},
+ {"type":"note","title":"PRACTISE","pairs":[{"label":"Leaving work","tone":"lilac","text":"I'm heading off now. Bye!"},{"label":"Ending a call","tone":"blue","text":"Talk to you soon. Bye!"},{"label":"With friends","tone":"peach","text":"Gotta go. See ya!"}]},
+ {"type":"cta"}
+]}

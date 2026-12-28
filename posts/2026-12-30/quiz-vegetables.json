@@ -1,0 +1,14 @@
+{
+ "title": "Can you name these 6 vegetables in English?",
+ "subtitle": "Some are tricky! Answer before the timer ends!",
+ "items": [
+  {"image":"objects/carrot.svg","word":"Carrot","ipa":"/ˈkær.ət/","answer":"It's a carrot."},
+  {"image":"objects/broccoli.svg","word":"Broccoli","ipa":"/ˈbrɒk.əl.i/","answer":"It's broccoli.","tip":"No 'a': say 'some broccoli'."},
+  {"image":"objects/aubergine.svg","word":"Aubergine","ipa":"/ˈəʊ.bə.ʒiːn/","answer":"It's an aubergine.","tip":"Also brinjal (India) or eggplant (US)."},
+  {"image":"objects/garlic.svg","word":"Garlic","ipa":"/ˈɡɑː.lɪk/","answer":"It's garlic.","tip":"One small piece is a 'clove'."},
+  {"image":"objects/onion.svg","word":"Onion","ipa":"/ˈʌn.jən/","answer":"It's an onion.","tip":"Sounds like 'UN-yun'."},
+  {"image":"objects/chilli.svg","word":"Chilli","ipa":"/ˈtʃɪl.i/","answer":"It's a chilli.","tip":"US spelling: chili."}
+ ],
+ "outroTitle": "How many did you get right?",
+ "outroCta": "Practise speaking English every day with SpeakVerse. Link in bio."
+}
