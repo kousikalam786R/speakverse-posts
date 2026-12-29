@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Restaurant","title2":"Phrases","pose":"photo_me"},
+ {"type":"photo_card","n":1,"title":"A table for two","meaning":"Ask for a table when you arrive.","pose":"photo_peace","example":"Hi! *A table for two*, please."},
+ {"type":"photo_card","n":2,"title":"Is it spicy?","meaning":"Ask about a dish before you order it.","pose":"photo_surprised","example":"This curry looks good. *Is it spicy?*"},
+ {"type":"photo_card","n":3,"title":"I'll have the...","meaning":"A polite, simple way to order food.","pose":"photo_pointing","example":"*I'll have the* paneer tikka, please."},
+ {"type":"photo_card","n":4,"title":"The bill, please","meaning":"A polite way to ask to pay at the end.","pose":"photo_proud","example":"That was lovely. *The bill, please!*"},
+ {"type":"app"}
+]}

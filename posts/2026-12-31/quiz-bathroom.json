@@ -1,0 +1,14 @@
+{
+ "title": "Can you name these 6 bathroom things?",
+ "subtitle": "Answer before the timer ends!",
+ "items": [
+  {"image":"objects/bathtub.svg","word":"Bathtub","ipa":"/ˈbɑːθ.tʌb/","answer":"It's a bathtub.","tip":"In the UK, often just 'bath'."},
+  {"image":"objects/shower.svg","word":"Shower","ipa":"/ˈʃaʊ.ər/","answer":"It's a shower.","tip":"Say 'take a shower' or 'have a shower'."},
+  {"image":"objects/soap.svg","word":"Soap","ipa":"/səʊp/","answer":"It's soap.","tip":"One piece is 'a bar of soap'."},
+  {"image":"objects/razor.svg","word":"Razor","ipa":"/ˈreɪ.zər/","answer":"It's a razor.","tip":"You use it to shave."},
+  {"image":"objects/mirror.svg","word":"Mirror","ipa":"/ˈmɪr.ər/","answer":"It's a mirror."},
+  {"image":"objects/lotion_bottle.svg","word":"Lotion","ipa":"/ˈləʊ.ʃən/","answer":"It's a bottle of lotion.","tip":"Rhymes with 'ocean'."}
+ ],
+ "outroTitle": "How many did you get right?",
+ "outroCta": "Practise speaking English every day with SpeakVerse. Link in bio."
+}

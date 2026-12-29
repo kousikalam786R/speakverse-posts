@@ -1,0 +1,6 @@
+{"type":"carousel","slides":[
+ {"type":"speaking","prompt":"Describe the best day of your year.","questions":["What happened?","Who were you with?","Why was it so special?"]},
+ {"type":"note","title":"USEFUL PHRASES","pairs":[{"label":"Start","tone":"blue","text":"My best day this year was..."},{"label":"Add detail","tone":"sage","text":"What made it special was..."},{"label":"Finish","tone":"butter","text":"I'll never forget it."}]},
+ {"type":"note","title":"SAMPLE ANSWER","pairs":[{"label":"What","tone":"lilac","text":"It was my sister's wedding."},{"label":"Who","tone":"blue","text":"My whole family was there."},{"label":"Why","tone":"peach","text":"We danced all night long."}]},
+ {"type":"cta"}
+]}
