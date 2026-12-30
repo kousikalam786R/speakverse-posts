@@ -1,0 +1,9 @@
+{"type":"carousel","slides":[
+ {"type":"genz_versus","title":"Say it like Gen Z","label1":"Normal","text1":"That's really good!","label2":"Gen Z","text2":"That's fire!","pose":"photo_surprised",
+  "chat":[{"from":"in","text":"How was the party last night?"},{"from":"out","text":"Honestly? It was *fire*!"}]},
+ {"type":"genz_versus","title":"Say it like Gen Z","label1":"Normal","text1":"Okay, sure!","label2":"Gen Z","text2":"Bet.","pose":"photo_ok",
+  "chat":[{"from":"in","text":"Dinner at 8 tonight?"},{"from":"out","text":"*Bet.* See you there!"}]},
+ {"type":"genz_versus","title":"Say it like Gen Z","label1":"Normal","text1":"You're so right!","label2":"Gen Z","text2":"Facts!","pose":"photo_pointing",
+  "chat":[{"from":"in","text":"New year, new goals!"},{"from":"out","text":"*Facts!* Gym starts Monday."}]},
+ {"type":"cta"}
+]}

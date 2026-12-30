@@ -1,0 +1,12 @@
+{"type":"carousel","slides":[
+ {"type":"list_cover","questions":["Crocodile tears?","Chicken out?","The lion's share?"],"subtitle":"More animal idioms you'll actually hear","pose":"photo_cheer","part":2},
+ {"type":"list_card","n":1,"total":8,"title":"Raining cats and dogs","meaning":"Raining very heavily.","example":"Take an umbrella. It's raining cats and dogs!","image":"objects/cloud_with_rain.png"},
+ {"type":"list_card","n":2,"total":8,"title":"The lion's share","meaning":"The biggest part of something.","example":"My brother ate the lion's share of the cake.","image":"objects/lion.png"},
+ {"type":"list_card","n":3,"total":8,"title":"Crocodile tears","meaning":"Fake tears; pretending to be sad.","example":"Don't believe him. Those are crocodile tears.","image":"objects/crocodile.png"},
+ {"type":"list_card","n":4,"total":8,"title":"A fish out of water","meaning":"Someone who feels uneasy in a new place.","example":"I felt like a fish out of water at the party.","image":"objects/fish.png"},
+ {"type":"list_card","n":5,"total":8,"title":"Early bird","meaning":"Someone who gets up or arrives early.","example":"I'm an early bird. I'm up at 5 am.","image":"objects/rooster.png"},
+ {"type":"list_card","n":6,"total":8,"title":"Chicken out","meaning":"To not do something because you're scared.","example":"I wanted to sing, but I chickened out.","image":"objects/chicken.png"},
+ {"type":"list_card","n":7,"total":8,"title":"Monkey business","meaning":"Silly or naughty behaviour.","example":"No monkey business in class, please!","image":"objects/monkey_face.png"},
+ {"type":"list_card","n":8,"total":8,"title":"Eager beaver","meaning":"Someone who is very keen to work.","example":"The new intern is a real eager beaver.","image":"objects/beaver.png"},
+ {"type":"app"}
+]}
