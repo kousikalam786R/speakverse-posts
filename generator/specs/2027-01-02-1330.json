@@ -1,0 +1,9 @@
+{"type":"carousel","slides":[
+ {"type":"frame_cover","title":"Phrasal Verbs\nwith LOOK","theme":"blue"},
+ {"type":"frame_card","title":"Look after","meaning":"To take care of someone or something","image":"objects/dog_face.png","example":"Can you *look after* my dog this weekend?","theme":"blue"},
+ {"type":"frame_card","title":"Look up","meaning":"To find information in a book or online","image":"objects/open_book.png","example":"I *looked up* the word in a dictionary.","theme":"blue"},
+ {"type":"frame_card","title":"Look forward to","meaning":"To feel excited about a future event","image":"objects/party_popper.png","example":"I'm *looking forward to* the party!","theme":"blue"},
+ {"type":"frame_card","title":"Look into","meaning":"To check or study a problem carefully","image":"objects/magnifying_glass.png","example":"We'll *look into* the problem today.","theme":"blue"},
+ {"type":"frame_card","title":"Look out","meaning":"Be careful! Watch for danger","image":"objects/warning.png","example":"*Look out!* A car is coming!","theme":"blue"},
+ {"type":"app","theme":"blue"}
+]}

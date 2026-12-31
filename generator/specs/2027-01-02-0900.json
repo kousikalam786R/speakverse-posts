@@ -1,0 +1,6 @@
+{"type":"carousel","slides":[
+ {"type":"split","top":{"word":"Very cold","note":"(Basic)"},"bottom":{"word":"Freezing","note":"(Advanced)","extra":"“Close the window, I'm freezing!”"},"image":"objects/cold_face.png"},
+ {"type":"note","title":"MEANING","pairs":[{"label":"Means","tone":"blue","text":"Extremely cold."},{"label":"Sounds like","tone":"butter","text":"FREE-zing"},{"label":"Opposite","tone":"peach","text":"Boiling (very hot)"}]},
+ {"type":"note","title":"USE IT","pairs":[{"label":"Basic","tone":"lilac","text":"It's very cold today."},{"label":"Advanced","tone":"sage","text":"It's freezing today!"},{"label":"Advanced","tone":"blue","text":"My hands are freezing."}]},
+ {"type":"cta"}
+]}
