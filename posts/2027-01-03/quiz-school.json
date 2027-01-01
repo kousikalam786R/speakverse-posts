@@ -1,0 +1,8 @@
+{"title": "Can you name these 6 school things in English?", "subtitle": "You see them in classrooms and labs. Answer fast!", "items": [
+{"image": "objects/backpack.svg", "word": "Backpack", "ipa": "/ˈbæk.pæk/", "answer": "It's a backpack.", "tip": "Also called a rucksack or school bag"},
+{"image": "objects/globe.svg", "word": "Globe", "ipa": "/ɡləʊb/", "answer": "It's a globe.", "tip": "Rhymes with \"robe\""},
+{"image": "objects/abacus.svg", "word": "Abacus", "ipa": "/ˈæb.ə.kəs/", "answer": "It's an abacus.", "tip": "Stress the first part: AB-a-cus"},
+{"image": "objects/microscope.svg", "word": "Microscope", "ipa": "/ˈmaɪ.krə.skəʊp/", "answer": "It's a microscope."},
+{"image": "objects/ruler.svg", "word": "Ruler", "ipa": "/ˈruː.lə/", "answer": "It's a ruler."},
+{"image": "objects/test_tube.svg", "word": "Test tube", "ipa": "/ˈtest ˌtjuːb/", "answer": "It's a test tube."}],
+"outroTitle": "How many did you get right?", "outroCta": "Practise speaking English every day with SpeakVerse. Link in bio."}

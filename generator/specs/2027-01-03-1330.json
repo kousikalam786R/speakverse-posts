@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Ways to say","title2":"\"Hurry up!\"","pose":"photo_pointing"},
+ {"type":"photo_card","n":1,"title":"Get a move on!","meaning":"Move faster, we need to go.","pose":"photo_serious","example":"*Get a move on*! The bus is leaving."},
+ {"type":"photo_card","n":2,"title":"Step on it!","meaning":"Go faster, usually when driving.","pose":"photo_stressed","example":"We'll miss our flight. *Step on it*!"},
+ {"type":"photo_card","n":3,"title":"Pick up the pace!","meaning":"Walk or work a bit faster.","pose":"photo_cheer","example":"*Pick up the pace*, we're almost there!"},
+ {"type":"photo_card","n":4,"title":"Make it quick!","meaning":"Do it fast, please.","pose":"photo_surprised","example":"Sure, grab a coffee, but *make it quick*!"},
+ {"type":"app"}
+]}

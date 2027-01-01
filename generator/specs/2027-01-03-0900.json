@@ -1,0 +1,6 @@
+{"type":"carousel","slides":[
+ {"type":"note","title":"INSTEAD OF \"YOU'RE WELCOME\"","pairs":[{"label":"Don't say","tone":"peach","text":"You're welcome."},{"label":"Say this","tone":"sage","text":"My pleasure!"},{"label":"Or say","tone":"blue","text":"Anytime!"}]},
+ {"type":"note","title":"WHEN TO USE","pairs":[{"label":"My pleasure","tone":"sage","text":"Polite: at work, with guests."},{"label":"Anytime!","tone":"blue","text":"Friendly: with friends."},{"label":"You're welcome","tone":"butter","text":"Correct, but can sound stiff."}]},
+ {"type":"note","title":"MORE OPTIONS","pairs":[{"label":"Relaxed","tone":"lilac","text":"No worries!"},{"label":"Helpful","tone":"sage","text":"Happy to help."},{"label":"Modest","tone":"butter","text":"Don't mention it."}]},
+ {"type":"cta"}
+]}
