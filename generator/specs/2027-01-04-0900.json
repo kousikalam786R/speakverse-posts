@@ -1,0 +1,6 @@
+{"type":"carousel","slides":[
+ {"type":"split","top":{"word":"Ambitious","note":"(Word of the day)"},"bottom":{"word":"Has big goals","note":"(Meaning)","extra":"“She's an ambitious student.”"},"image":"objects/rocket.png"},
+ {"type":"note","title":"MEANING","pairs":[{"label":"Means","tone":"blue","text":"Wanting to succeed."},{"label":"Sounds like","tone":"butter","text":"am-BISH-us"},{"label":"Opposite","tone":"peach","text":"Unambitious"}]},
+ {"type":"note","title":"USE IT","pairs":[{"label":"For a person","tone":"sage","text":"My sister is very ambitious."},{"label":"For a plan","tone":"lilac","text":"That's an ambitious plan!"},{"label":"About yourself","tone":"blue","text":"I'm ambitious and focused."}]},
+ {"type":"cta"}
+]}

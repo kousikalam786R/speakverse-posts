@@ -1,0 +1,8 @@
+{"type":"carousel","slides":[
+ {"type":"photo_cover","title1":"Social Media","title2":"Slang","pose":"photo_cheer"},
+ {"type":"photo_card","n":1,"title":"Go viral","meaning":"To spread very fast online.","pose":"photo_surprised","example":"Her dance video *went viral* overnight!"},
+ {"type":"photo_card","n":2,"title":"Clickbait","meaning":"A title that tricks you into clicking.","pose":"photo_cringe","example":"Don't open that link. It's just *clickbait*."},
+ {"type":"photo_card","n":3,"title":"Lurker","meaning":"Someone who reads posts but never comments.","pose":"photo_shy","example":"I never comment. I'm just a *lurker*."},
+ {"type":"photo_card","n":4,"title":"Doomscrolling","meaning":"Reading bad news online and not stopping.","pose":"photo_stressed","example":"I was *doomscrolling* until 2 a.m. again."},
+ {"type":"app"}
+]}
